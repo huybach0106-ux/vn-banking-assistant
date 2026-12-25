@@ -1,0 +1,36 @@
+# GPU stack: vLLM serves the fine-tuned model, FastAPI runs the agent, Gradio is the UI.
+#   docker compose up --build
+# No GPU? Start only api + ui and point BANKBOT_LLM_BASE_URL at any OpenAI-compatible API in .env:
+#   docker compose up --build api ui
+services:
+  vllm:
+    image: vllm/vllm-openai:latest
+    profiles: ["gpu"]
+    command: >
+      --model /models/final
+      --served-model-name bankbot-qwen2.5-1.5b
+      --max-model-len 4096
+      --gpu-memory-utilization 0.85
+    volumes:
+      - ./outputs:/models:ro
+    ports: ["8000:8000"]
+    deploy:
+      resources:
+        reservations:
+          devices: [{ driver: nvidia, count: 1, capabilities: [gpu] }]
+
+  api:
+    build: { context: ., dockerfile: docker/Dockerfile.api }
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      BANKBOT_LLM_BASE_URL: ${BANKBOT_LLM_BASE_URL:-http://vllm:8000/v1}
+    ports: ["8080:8080"]
+
+  ui:
+    build: { context: ., dockerfile: docker/Dockerfile.ui }
+    environment:
+      BANKBOT_API_URL: http://api:8080
+    ports: ["7860:7860"]
+    depends_on: [api]

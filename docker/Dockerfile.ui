@@ -1,0 +1,9 @@
+FROM python:3.11-slim
+
+ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 PIP_NO_CACHE_DIR=1
+WORKDIR /app
+RUN pip install "gradio>=4.30" "requests>=2.31" && useradd --create-home appuser
+COPY ui ./ui
+USER appuser
+EXPOSE 7860
+CMD ["python", "ui/gradio_app.py"]
