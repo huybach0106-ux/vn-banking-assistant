@@ -43,46 +43,76 @@ flowchart LR
 
 ## Results
 
-Fill these tables from your own runs (`notebooks/train_colab.ipynb`, free Colab T4, ~2.5–3.5 h end to end).
-`python -m evaluation.run_all --models base=...,sft=...,grpo=...` serves each checkpoint with vLLM and runs every
-benchmark; `python -m evaluation.compare` prints these tables from `results/*.json`.
+All numbers below come from one run of `notebooks/train_colab.ipynb` on a free Colab T4
+(SFT 49 min, GRPO 119 min). `python -m evaluation.run_all` serves each checkpoint with vLLM (fp16) and runs every
+benchmark; `python -m evaluation.compare` builds these tables from `results/*.json`. Single seed, so differences of a
+few points between SFT and GRPO are within noise.
 
-**Tool calling — held-out phrasings and values** (`evaluation/eval_toolcall.py`)
+**Tool calling** – 253 prompts whose phrasings *and* values never appear in training (`evaluation/eval_toolcall.py`)
 
 | Model | Decision | Tool | Args | Exact | Doc query recall@3 |
 |---|---|---|---|---|---|
-| Qwen2.5-1.5B-Instruct (prompted, no fine-tune) | | | | | |
-| + SFT (LoRA) | | | | | |
-| + SFT + GRPO | | | | | |
-| Llama-3.3-70B via API (reference) | | | | | |
+| Qwen2.5-1.5B-Instruct, prompted | 0.028 | 0.028 | 0.028 | 0.028 | – |
+| + SFT (LoRA) | **0.976** | **0.949** | **0.819** | 0.585 | **0.524** |
+| + SFT + GRPO | **0.976** | 0.933 | 0.818 | **0.636** | 0.381 |
 
-**End-to-end agent** (`evaluation/eval_e2e.py`)
+The base model gets the same system prompt and tool schemas; the parser found no `<tool_call>` block in its outputs,
+so its 0.028 is the 7 prompts where *not* calling a tool is the right answer. Scoring is strict on format.
 
-| Model | Fact recall | Hallucinated-number rate ↓ | Citation rate (docs) | p50 latency |
-|---|---|---|---|---|
-| Base | | | | |
-| SFT | | | | |
-| SFT + GRPO | | | | |
+**End-to-end agent** – 69 multi-step conversations with real tool execution (`evaluation/eval_e2e.py`)
 
-**Retrieval** (`make eval-rag`, offline and reproducible in CI). BM25 baseline on this KB:
+| Model | Fact recall | Hallucinated-number rate ↓ | Citation rate (docs) | Tool calls / turn | p50 / p95 latency |
+|---|---|---|---|---|---|
+| Base | 0.087 | 0.246 | 0.000 | 0.00 | 1.03 s / 6.56 s |
+| SFT | **0.572** | **0.043** | **0.619** | 0.97 | 2.34 s / 3.92 s |
+| SFT + GRPO | 0.558 | 0.072 | 0.524 | 0.99 | 2.38 s / 3.90 s |
 
-| Retriever | Phrasing | Recall@1 | Recall@3 | MRR |
-|---|---|---|---|---|
-| BM25 (+ diacritic-free tokens) | seen | 0.721 | 0.884 | 0.810 |
-| BM25 (+ diacritic-free tokens) | held-out | 0.571 | 0.762 | 0.682 |
-| Dense (multilingual-e5-small) | held-out | | | |
-| Hybrid (RRF) | held-out | | | |
+**Serving** – vLLM 0.33, fp16, T4 16 GB, 1.5B model (`evaluation/bench_latency.py`)
 
-BM25 drops on paraphrases ("gửi tiền nhanh sang bank khác" vs. "chuyển tiền liên ngân hàng"). That
-gap is what the dense and hybrid retrievers are meant to close: run
-`python -m evaluation.eval_rag --retrievers bm25,dense,hybrid` after `pip install -e ".[dense]"`.
+| Model | Concurrency 1: p50 / p95 | Concurrency 8: p50 / p95 | Throughput at 8 |
+|---|---|---|---|
+| Base | 1.18 s / 4.46 s | 1.58 s / 5.70 s | 2.8 req/s |
+| SFT + GRPO | 0.85 s / 1.27 s | 1.27 s / 1.89 s | 5.4 req/s |
 
-**Serving: fp16 vs 4-bit** (`evaluation/bench_latency.py` + `nvidia-smi`)
+Token throughput is the same (≈56 tok/s single stream, ≈270 tok/s at 8) – the fine-tuned model is faster per
+request only because it answers with a short tool call instead of long prose.
 
-| Precision | GPU memory | p50 latency (c=1) | Throughput (c=8) | Exact (tool calling) |
-|---|---|---|---|---|
-| fp16 | | | | |
-| 4-bit (bitsandbytes) | | | | |
+**Retrieval** (`make eval-rag`, offline, runs in CI) – BM25 with extra diacritic-free tokens:
+
+| Phrasing | Recall@1 | Recall@3 | MRR |
+|---|---|---|---|
+| seen | 0.721 | 0.884 | 0.810 |
+| held-out | 0.571 | 0.762 | 0.682 |
+
+### What the numbers say
+
+1. **SFT does almost all the work.** Tool choice goes from 3% to 95% and the hallucinated-number rate drops
+   from 25% to 4%: grounding the answer in tool output is what removes made-up figures.
+2. **The held-out split exposes keyword shortcuts.** Exact match is 0/25 for two intents:
+   - *savings at the counter*: training says "tại quầy"/"ra quầy"; the test says "ra chi nhánh gửi trực tiếp".
+     The model keeps the default channel `truc_tuyen` every time (args 0.67 = 2 of 3 fields).
+   - *annuity loan*: training says "trả đều"/"bằng nhau"; the test says "gốc lãi chia đều". The model never switches
+     `phuong_thuc` to `goc_lai_deu`.
+
+   Both intents had only 2–3 training templates. The model learned a keyword → argument mapping rather than the
+   meaning. A split by values alone would have hidden this.
+3. **GRPO v1 adds little on top of SFT.** Exact match rises 0.585 → 0.636 (148 → 161 of 253), but the gain comes
+   from one intent (card locking: 4 → 24 of 25 exact); document lookup and citations get slightly worse.
+   The training logs explain why: the SFT model already scored ≈4.3 of 4.5 on the GRPO prompts from step 1, and in
+   70–100% of groups all 6 samples received the same reward (`frac_reward_zero_std`). With zero advantage there is
+   no gradient (`grad_norm` ≈ 1e-6 on many steps) and KL stayed ≈1e-4.
+4. **Over-calling.** After SFT the model calls a tool on all 4 "missing information" prompts instead of asking a
+   question (the base model, which never calls tools, gets them right by default). The eval set has only 7
+   no-tool / clarify prompts, too few to measure this well.
+
+### Next iteration
+
+- **Data:** 8–10 paraphrase templates per intent (including no-diacritic and abbreviated text) and 30+ clarify /
+  no-tool test prompts.
+- **GRPO v2:** keep only prompts the SFT model solves *sometimes* (pass rate strictly between 0 and 1 over 6 samples),
+  sampling temperature 1.0–1.2, so each group carries a learning signal.
+- **Human-written test set** of ~100 real-style questions, to measure the gap between synthetic and real phrasing.
+- Dense / hybrid retrieval and a 4-bit serving comparison.
 
 ## Quickstart
 
@@ -139,7 +169,7 @@ ui/                 Gradio chat with tool-trace panel
 tests/              unit tests (tools, parsing, guardrails, RAG, agent, rewards, API, data)
 ```
 
-## Limitations and next steps
+## Limitations
 
 - The KB and conversations are synthetic. Real deployment needs real documents, authentication and
   human evaluation of answer quality.

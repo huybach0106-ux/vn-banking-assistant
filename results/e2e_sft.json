@@ -1,0 +1,846 @@
+{
+  "summary": {
+    "run": "sft",
+    "n": 69,
+    "fact_recall": 0.572463768115942,
+    "hallucinated_number_rate": 0.043478260869565216,
+    "citation_rate_doc": 0.6190476190476191,
+    "avg_tool_calls": 0.9710144927536232,
+    "latency_p50_s": 2.3360813920000965,
+    "latency_p95_s": 3.9210469130000547
+  },
+  "records": [
+    {
+      "intent": "fx",
+      "question": "Bên mình niêm yết KRW giá bán ra bao nhiêu thế?",
+      "answer": "Dạ, tỷ giá KRW hôm nay: mua tiền mặt 16,9, mua chuyển khoản 17,6 và bán ra 19,2 VND (dữ liệu minh họa của Ngân hàng Demo).",
+      "fact_recall": 1.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 1,
+      "tools": [
+        "tra_cuu_ty_gia"
+      ]
+    },
+    {
+      "intent": "fx",
+      "question": "Bên mình niêm yết nhân dân tệ giá bán ra bao nhiêu thế?",
+      "answer": "Dạ, tỷ giá CNY hôm nay: mua tiền mặt 3420, mua chuyển khoản 3450 và bán ra 3580 VND (dữ liệu minh họa của Ngân hàng Demo).",
+      "fact_recall": 1.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 1,
+      "tools": [
+        "tra_cuu_ty_gia"
+      ]
+    },
+    {
+      "intent": "fx",
+      "question": "Bên mình niêm yết đô giá bán ra bao nhiêu thế?",
+      "answer": "Dạ, tỷ giá USD hôm nay: mua tiền mặt 25150, mua chuyển khoản 25180 và bán ra 25480 VND (dữ liệu minh họa của Ngân hàng Demo).",
+      "fact_recall": 1.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 1,
+      "tools": [
+        "tra_cuu_ty_gia"
+      ]
+    },
+    {
+      "intent": "fx",
+      "question": "Bên mình niêm yết bảng Anh giá bán ra bao nhiêu thế?",
+      "answer": "Dạ, tỷ giá GBP hôm nay: mua tiền mặt 31650, mua chuyển khoản 31800 và bán ra 32900 VND (dữ liệu minh họa của Ngân hàng Demo).",
+      "fact_recall": 1.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 1,
+      "tools": [
+        "tra_cuu_ty_gia"
+      ]
+    },
+    {
+      "intent": "fx",
+      "question": "Hôm nay 1 AUD đổi được bao nhiêu tiền Việt?",
+      "answer": "Dạ, hôm nay 1 AUD mua tiền mặt 16250 VND, mua chuyển khoản 16330 VND và bán ra 16950 VND (dữ liệu minh họa của Ngân hàng Demo).",
+      "fact_recall": 1.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 1,
+      "tools": [
+        "tra_cuu_ty_gia"
+      ]
+    },
+    {
+      "intent": "fx",
+      "question": "Bên mình niêm yết yên giá bán ra bao nhiêu thế?",
+      "answer": "Dạ, tỷ giá JPY hôm nay: mua tiền mặt 162,5, mua chuyển khoản 164,1 và bán ra 171,8 VND (dữ liệu minh họa của Ngân hàng Demo).",
+      "fact_recall": 1.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 1,
+      "tools": [
+        "tra_cuu_ty_gia"
+      ]
+    },
+    {
+      "intent": "fx",
+      "question": "Bên mình niêm yết đô Mỹ giá bán ra bao nhiêu thế?",
+      "answer": "Dạ, tỷ giá USD hôm nay: mua tiền mặt 25150, mua chuyển khoản 25180 và bán ra 25480 VND (dữ liệu minh họa của Ngân hàng Demo).",
+      "fact_recall": 1.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 1,
+      "tools": [
+        "tra_cuu_ty_gia"
+      ]
+    },
+    {
+      "intent": "fx",
+      "question": "Bên mình niêm yết đô Mỹ giá bán ra bao nhiêu thế?",
+      "answer": "Dạ, tỷ giá USD hôm nay: mua tiền mặt 25150, mua chuyển khoản 25180 và bán ra 25480 VND (dữ liệu minh họa của Ngân hàng Demo).",
+      "fact_recall": 1.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 1,
+      "tools": [
+        "tra_cuu_ty_gia"
+      ]
+    },
+    {
+      "intent": "loan",
+      "question": "Em cần ước tính tiền góp hằng tháng cho món vay 250tr, thời hạn 15 năm, lãi 16,5 phần trăm một năm.",
+      "answer": "Dạ, với khoản vay 250.000.000 VND, lãi suất 16,5%/năm trong 180 tháng theo dư nợ giảm dần, tháng đầu trả khoảng 4.826.389 VND và tháng cuối khoảng 1.407.986 VND. Tổng tiền lãi khoảng 311.093.750 VND, tổng phải trả 561.093.750 VND. Đây là số ước tính, chưa gồm phí và bảo hiểm ạ.",
+      "fact_recall": 1.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 1,
+      "tools": [
+        "tinh_lai_vay"
+      ]
+    },
+    {
+      "intent": "loan",
+      "question": "Với 8,5%/ năm một năm, vay 250 củ và trả dần trong 4 năm thì tổng phải trả bao nhiêu?",
+      "answer": "Dạ, với khoản vay 250.000.000 VND, lãi suất 8,5%/năm trong 4 tháng theo phương thức trả đều, mỗi tháng anh/chị trả khoảng 63.610.677 VND. Tổng tiền lãi khoảng 4.442.707 VND, tổng phải trả 254.442.707 VND. Đây là số ước tính, chưa gồm phí và bảo hiểm ạ.",
+      "fact_recall": 0.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 1,
+      "tools": [
+        "tinh_lai_vay"
+      ]
+    },
+    {
+      "intent": "loan",
+      "question": "Em cần ước tính tiền góp hằng tháng cho món vay 400 triệu đồng, thời hạn 180 tháng, lãi 14%.",
+      "answer": "Dạ, với khoản vay 400.000.000 VND, lãi suất 14%/năm trong 180 tháng theo dư nợ giảm dần, tháng đầu trả khoảng 6.888.889 VND và tháng cuối khoảng 2.248.148 VND. Tổng tiền lãi khoảng 422.333.333 VND, tổng phải trả 822.333.333 VND. Đây là số ước tính, chưa gồm phí và bảo hiểm ạ.",
+      "fact_recall": 1.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 1,
+      "tools": [
+        "tinh_lai_vay"
+      ]
+    },
+    {
+      "intent": "loan",
+      "question": "Với 16,5 phần trăm một năm một năm, vay 70 triệu đồng và trả dần trong 30 tháng thì tổng phải trả bao nhiêu?",
+      "answer": "Dạ, với khoản vay 70.000.000 VND, lãi suất 16,5%/năm trong 30 tháng theo phương thức trả đều, mỗi tháng anh/chị trả khoảng 2.863.357 VND. Tổng tiền lãi khoảng 15.900.724 VND, tổng phải trả 85.900.724 VND. Đây là số ước tính, chưa gồm phí và bảo hiểm ạ.",
+      "fact_recall": 0.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 1,
+      "tools": [
+        "tinh_lai_vay"
+      ]
+    },
+    {
+      "intent": "loan",
+      "question": "Với lãi 11% một năm, vay 45 củ và trả dần trong 84 tháng thì tổng phải trả bao nhiêu?",
+      "answer": "Dạ, với khoản vay 45.000.000 VND, lãi suất 11%/năm trong 84 tháng theo phương thức trả đều, mỗi tháng anh/chị trả khoảng 770.510 VND. Tổng tiền lãi khoảng 19.722.810 VND, tổng phải trả 64.722.810 VND. Đây là số ước tính, chưa gồm phí và bảo hiểm ạ.",
+      "fact_recall": 0.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 1,
+      "tools": [
+        "tinh_lai_vay"
+      ]
+    },
+    {
+      "intent": "loan",
+      "question": "Với 8,5% một năm, vay 1 tỷ 500 triệu và trả dần trong 84 tháng thì tổng phải trả bao nhiêu?",
+      "answer": "Dạ, với khoản vay 1.500.000.000 VND, lãi suất 8,5%/năm trong 84 tháng theo phương thức trả đều, mỗi tháng anh/chị trả khoảng 23.754.728 VND. Tổng tiền lãi khoảng 495.397.165 VND, tổng phải trả 1.995.397.165 VND. Đây là số ước tính, chưa gồm phí và bảo hiểm ạ.",
+      "fact_recall": 0.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 1,
+      "tools": [
+        "tinh_lai_vay"
+      ]
+    },
+    {
+      "intent": "loan",
+      "question": "Em cần ước tính tiền góp hằng tháng cho món vay 250 củ, thời hạn 9 tháng, lãi 14%/ năm.",
+      "answer": "Dạ, với khoản vay 250.000.000 VND, lãi suất 14%/năm trong 9 tháng theo dư nợ giảm dần, tháng đầu trả khoảng 30.694.444 VND và tháng cuối khoảng 28.101.852 VND. Tổng tiền lãi khoảng 14.583.333 VND, tổng phải trả 264.583.333 VND. Đây là số ước tính, chưa gồm phí và bảo hiểm ạ.",
+      "fact_recall": 1.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 1,
+      "tools": [
+        "tinh_lai_vay"
+      ]
+    },
+    {
+      "intent": "loan",
+      "question": "Với 8,5% một năm, vay 400 triệu và trả dần trong 30 tháng thì tổng phải trả bao nhiêu?",
+      "answer": "Dạ, với khoản vay 400.000.000 VND, lãi suất 8,5%/năm trong 30 tháng theo phương thức trả đều, mỗi tháng anh/chị trả khoảng 14.847.126 VND. Tổng tiền lãi khoảng 45.413.783 VND, tổng phải trả 445.413.783 VND. Đây là số ước tính, chưa gồm phí và bảo hiểm ạ.",
+      "fact_recall": 0.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 1,
+      "tools": [
+        "tinh_lai_vay"
+      ]
+    },
+    {
+      "intent": "loan_annuity",
+      "question": "Phương án gốc lãi chia đều: vay 45 triệu, lãi suất lãi 16,5%, kỳ hạn 9 tháng, mỗi kỳ trả bao nhiêu?",
+      "answer": "Dạ, với khoản vay 45.000.000 VND, lãi suất 16,5%/năm trong 9 tháng theo phương án gốc chia đều, mỗi tháng anh/chị trả khoảng 5.618.750 VND. Tổng tiền lãi khoảng 3.093.750 VND, tổng phải trả 48.093.750 VND. Đây là số ước tính, chưa gồm phí và bảo hiểm ạ.",
+      "fact_recall": 0.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 1,
+      "tools": [
+        "tinh_lai_vay"
+      ]
+    },
+    {
+      "intent": "loan_annuity",
+      "question": "Phương án gốc lãi chia đều: vay 70tr, lãi suất 11%/ năm, kỳ hạn 180 tháng, mỗi kỳ trả bao nhiêu?",
+      "answer": "Dạ, em xin lỗi vì lỗi này. Em sẽ tính khoản vay cho anh/chị vào đây rồi anh/chị kiểm tra lại nhé.",
+      "fact_recall": 0.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 0,
+      "tools": []
+    },
+    {
+      "intent": "loan_annuity",
+      "question": "Phương án gốc lãi chia đều: vay 45 củ, lãi suất 11%, kỳ hạn 4 năm, mỗi kỳ trả bao nhiêu?",
+      "answer": "Dạ, với khoản vay 45.000.000 VND, lãi suất 11%/năm trong 4 tháng theo dư nợ giảm dần, mỗi tháng anh/chị trả khoảng 11.662.500 VND. Tổng tiền lãi khoảng 1.031.250 VND, tổng phải trả 46.031.250 VND. Đây là số ước tính, chưa gồm phí và bảo hiểm ạ.",
+      "fact_recall": 0.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 1,
+      "tools": [
+        "tinh_lai_vay"
+      ]
+    },
+    {
+      "intent": "loan_annuity",
+      "question": "Phương án gốc lãi chia đều: vay 1,5 tỷ, lãi suất 16,5%, kỳ hạn 84 tháng, mỗi kỳ trả bao nhiêu?",
+      "answer": "Dạ, với khoản vay 1.500.000.000 VND, lãi suất 16,5%/năm trong 84 tháng theo phương án gốc chia đều, mỗi tháng anh/chị trả khoảng 3.848.214 VND và cuối tháng khoảng 1.810.268 VND. Tổng tiền lãi khoảng 876.562.500 VND, tổng phải trả 2.376.562.500 VND. Đây là số ước tính, chưa gồm phí và bảo hiểm ạ.",
+      "fact_recall": 0.0,
+      "hallucinated": [
+        "1500000000",
+        "2376562500",
+        "876562500"
+      ],
+      "cited": false,
+      "steps": 1,
+      "tools": [
+        "tinh_lai_vay"
+      ]
+    },
+    {
+      "intent": "loan_annuity",
+      "question": "Phương án gốc lãi chia đều: vay 250 triệu, lãi suất 14%/năm, kỳ hạn 180 tháng, mỗi kỳ trả bao nhiêu?",
+      "answer": "Dạ, với khoản vay 250.000.000 VND, lãi suất 14%/năm trong 180 tháng theo phương án gốc chia đều, mỗi tháng anh/chị trả khoảng 4.305.556 VND. Tháng đầu trả khoảng 4.305.556 VND và tháng cuối khoảng 1.405.093 VND. Tổng tiền lãi khoảng 263.958.333 VND, tổng phải trả 513.958.333 VND. Đây là số ước tính, chưa gồm phí và bảo hiểm ạ.",
+      "fact_recall": 0.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 1,
+      "tools": [
+        "tinh_lai_vay"
+      ]
+    },
+    {
+      "intent": "loan_annuity",
+      "question": "Phương án gốc lãi chia đều: vay 1 tỷ 500 triệu, lãi suất lãi 8,5%, kỳ hạn 48 tháng, mỗi kỳ trả bao nhiêu?",
+      "answer": "Dạ, với khoản vay 1.500.000.000 VND, lãi suất 8,5%/năm trong 48 tháng theo phương thức dư nợ giảm dần, mỗi tháng anh/chị trả khoảng 41.875.000 VND và cuối tháng khoảng 31.471.354 VND. Tổng tiền lãi khoảng 260.312.500 VND, tổng phải trả 1.760.312.500 VND. Đây là số ước tính, chưa gồm phí và bảo hiểm ạ.",
+      "fact_recall": 0.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 1,
+      "tools": [
+        "tinh_lai_vay"
+      ]
+    },
+    {
+      "intent": "loan_annuity",
+      "question": "Phương án gốc lãi chia đều: vay 70 củ, lãi suất 11%/ năm, kỳ hạn 30 tháng, mỗi kỳ trả bao nhiêu?",
+      "answer": "Dạ, với khoản vay 70.000.000 VND, lãi suất 11%/năm trong 30 tháng theo phương án trả đều, mỗi tháng anh/chị trả khoảng 2.679.464 VND. Tổng tiền lãi khoảng 10.383.934 VND, tổng phải trả 80.383.934 VND. Đây là số ước tính, chưa gồm phí và bảo hiểm ạ.",
+      "fact_recall": 1.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 1,
+      "tools": [
+        "tinh_lai_vay"
+      ]
+    },
+    {
+      "intent": "loan_annuity",
+      "question": "Phương án gốc lãi chia đều: vay 70 củ, lãi suất 14%/năm, kỳ hạn 7 năm, mỗi kỳ trả bao nhiêu?",
+      "answer": "Dạ, với khoản vay 70.000.000 VND, lãi suất 14%/năm trong 7 tháng theo phương án trả đều, mỗi tháng anh/chị trả khoảng 10.472.079 VND. Tổng tiền lãi khoảng 3.304.553 VND, tổng phải trả 73.304.553 VND. Đây là số ước tính, chưa gồm phí và bảo hiểm ạ.",
+      "fact_recall": 0.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 1,
+      "tools": [
+        "tinh_lai_vay"
+      ]
+    },
+    {
+      "intent": "savings",
+      "question": "Em định để dành 15.000.000đ vào sổ tiết kiệm 1 năm, tiền lãi nhận được là bao nhiêu?",
+      "answer": "Dạ, gửi 15.000.000 VND kỳ hạn 12 tháng (trực tuyến) hưởng lãi suất 5,2%/năm, tiền lãi cuối kỳ khoảng 78.000 VND, tổng nhận về 15.780.000 VND ạ.",
+      "fact_recall": 0.0,
+      "hallucinated": [
+        "78000"
+      ],
+      "cited": false,
+      "steps": 1,
+      "tools": [
+        "tinh_lai_tiet_kiem"
+      ]
+    },
+    {
+      "intent": "savings",
+      "question": "Đáo hạn sau nửa năm, khoản tiền gửi 15tr của em sẽ sinh lời bao nhiêu?",
+      "answer": "Dạ, gửi 15.000.000 VND kỳ hạn 6 tháng (trực tuyến) hưởng lãi suất 4,5%/năm, tiền lãi cuối kỳ khoảng 33.750 VND, tổng nhận về 15.337.500 VND ạ.",
+      "fact_recall": 0.0,
+      "hallucinated": [
+        "33750"
+      ],
+      "cited": false,
+      "steps": 1,
+      "tools": [
+        "tinh_lai_tiet_kiem"
+      ]
+    },
+    {
+      "intent": "savings",
+      "question": "Đáo hạn sau 1 năm, khoản tiền gửi 2.000.000.000 VND của em sẽ sinh lời bao nhiêu?",
+      "answer": "Dạ, gửi 2.000.000.000 VND kỳ hạn 12 tháng (trực tuyến) hưởng lãi suất 5,2%/năm, tiền lãi cuối kỳ khoảng 104.000.000 VND, tổng nhận về 2.104.000.000 VND ạ.",
+      "fact_recall": 1.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 1,
+      "tools": [
+        "tinh_lai_tiet_kiem"
+      ]
+    },
+    {
+      "intent": "savings",
+      "question": "Đáo hạn sau 6 tháng, khoản tiền gửi 15 củ của em sẽ sinh lời bao nhiêu?",
+      "answer": "Dạ, gửi 15.000.000 VND kỳ hạn 6 tháng (trực tuyến) hưởng lãi suất 4,5%/năm, tiền lãi cuối kỳ khoảng 337.500 VND, tổng nhận về 15.337.500 VND ạ.",
+      "fact_recall": 1.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 1,
+      "tools": [
+        "tinh_lai_tiet_kiem"
+      ]
+    },
+    {
+      "intent": "savings",
+      "question": "Em định để dành 15.000.000đ vào sổ tiết kiệm 24 tháng, tiền lãi nhận được là bao nhiêu?",
+      "answer": "Dạ, gửi 15.000.000 VND kỳ hạn 24 tháng (trực tuyến) hưởng lãi suất 5,5%/năm, tiền lãi cuối kỳ khoảng 1.650.000 VND, tổng nhận về 16.650.000 VND ạ.",
+      "fact_recall": 1.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 1,
+      "tools": [
+        "tinh_lai_tiet_kiem"
+      ]
+    },
+    {
+      "intent": "savings",
+      "question": "Đáo hạn sau 12 tháng, khoản tiền gửi 75 củ của em sẽ sinh lời bao nhiêu?",
+      "answer": "Dạ, gửi 75.000.000 VND kỳ hạn 12 tháng (trực tuyến) hưởng lãi suất 5,2%/năm, tiền lãi cuối kỳ khoảng 3.900.000 VND, tổng nhận về 78.900.000 VND ạ.",
+      "fact_recall": 1.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 1,
+      "tools": [
+        "tinh_lai_tiet_kiem"
+      ]
+    },
+    {
+      "intent": "savings",
+      "question": "Đáo hạn sau 1 năm, khoản tiền gửi 30 triệu của em sẽ sinh lời bao nhiêu?",
+      "answer": "Dạ, gửi 30.000.000 VND kỳ hạn 12 tháng (trực tuyến) hưởng lãi suất 5,2%/năm, tiền lãi cuối kỳ khoảng 1.560.000 VND, tổng nhận về 31.560.000 VND ạ.",
+      "fact_recall": 1.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 1,
+      "tools": [
+        "tinh_lai_tiet_kiem"
+      ]
+    },
+    {
+      "intent": "savings",
+      "question": "Đáo hạn sau 6 tháng, khoản tiền gửi 30.000.000 của em sẽ sinh lời bao nhiêu?",
+      "answer": "Dạ, gửi 30.000.000 VND kỳ hạn 6 tháng (trực tuyến) hưởng lãi suất 4,5%/năm, tiền lãi cuối kỳ khoảng 675.000 VND, tổng nhận về 30.675.000 VND ạ.",
+      "fact_recall": 1.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 1,
+      "tools": [
+        "tinh_lai_tiet_kiem"
+      ]
+    },
+    {
+      "intent": "savings_counter",
+      "question": "Bố tôi muốn ra chi nhánh gửi trực tiếp 75 triệu, kỳ hạn 1 tháng, lãi là bao nhiêu?",
+      "answer": "Dạ, gửi 75.000.000 VND kỳ hạn 1 tháng (trực tuyến) hưởng lãi suất 3%/năm, tiền lãi cuối kỳ khoảng 187.500 VND, tổng nhận về 75.187.500 VND ạ.",
+      "fact_recall": 0.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 1,
+      "tools": [
+        "tinh_lai_tiet_kiem"
+      ]
+    },
+    {
+      "intent": "savings_counter",
+      "question": "Bố tôi muốn ra chi nhánh gửi trực tiếp 30.000.000đ, kỳ hạn 24 tháng, lãi là bao nhiêu?",
+      "answer": "Dạ, gửi 30.000.000 VND kỳ hạn 24 tháng (trực tuyến) hưởng lãi suất 5,5%/năm, tiền lãi cuối kỳ khoảng 3.300.000 VND, tổng nhận về 33.300.000 VND ạ.",
+      "fact_recall": 0.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 1,
+      "tools": [
+        "tinh_lai_tiet_kiem"
+      ]
+    },
+    {
+      "intent": "savings_counter",
+      "question": "Bố tôi muốn ra chi nhánh gửi trực tiếp 300 triệu đồng, kỳ hạn 24 tháng, lãi là bao nhiêu?",
+      "answer": "Dạ, gửi 300.000.000 VND kỳ hạn 24 tháng (trực tuyến) hưởng lãi suất 5,5%/năm, tiền lãi cuối kỳ khoảng 33.000.000 VND, tổng nhận về 333.000.000 VND ạ.",
+      "fact_recall": 0.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 1,
+      "tools": [
+        "tinh_lai_tiet_kiem"
+      ]
+    },
+    {
+      "intent": "savings_counter",
+      "question": "Bố tôi muốn ra chi nhánh gửi trực tiếp 30 triệu, kỳ hạn 1 tháng, lãi là bao nhiêu?",
+      "answer": "Dạ, gửi 30.000.000 VND kỳ hạn 1 tháng (trực tuyến) hưởng lãi suất 3%/năm, tiền lãi cuối kỳ khoảng 75.000 VND, tổng nhận về 30.075.000 VND ạ.",
+      "fact_recall": 0.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 1,
+      "tools": [
+        "tinh_lai_tiet_kiem"
+      ]
+    },
+    {
+      "intent": "savings_counter",
+      "question": "Bố tôi muốn ra chi nhánh gửi trực tiếp 75 triệu, kỳ hạn 1 tháng, lãi là bao nhiêu?",
+      "answer": "Dạ, gửi 75.000.000 VND kỳ hạn 1 tháng (trực tuyến) hưởng lãi suất 3%/năm, tiền lãi cuối kỳ khoảng 187.500 VND, tổng nhận về 75.187.500 VND ạ.",
+      "fact_recall": 0.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 1,
+      "tools": [
+        "tinh_lai_tiet_kiem"
+      ]
+    },
+    {
+      "intent": "savings_counter",
+      "question": "Bố tôi muốn ra chi nhánh gửi trực tiếp 30.000.000 VND, kỳ hạn nửa năm, lãi là bao nhiêu?",
+      "answer": "Dạ, gửi 30.000.000 VND kỳ hạn 6 tháng (trực tuyến) hưởng lãi suất 4,5%/năm, tiền lãi cuối kỳ khoảng 675.000 VND, tổng nhận về 30.675.000 VND ạ.",
+      "fact_recall": 0.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 1,
+      "tools": [
+        "tinh_lai_tiet_kiem"
+      ]
+    },
+    {
+      "intent": "savings_counter",
+      "question": "Bố tôi muốn ra chi nhánh gửi trực tiếp 30 triệu, kỳ hạn 1 tháng, lãi là bao nhiêu?",
+      "answer": "Dạ, gửi 30.000.000 VND kỳ hạn 1 tháng (trực tuyến) hưởng lãi suất 3%/năm, tiền lãi cuối kỳ khoảng 75.000 VND, tổng nhận về 30.075.000 VND ạ.",
+      "fact_recall": 0.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 1,
+      "tools": [
+        "tinh_lai_tiet_kiem"
+      ]
+    },
+    {
+      "intent": "savings_counter",
+      "question": "Bố tôi muốn ra chi nhánh gửi trực tiếp 30 củ, kỳ hạn 3 tháng, lãi là bao nhiêu?",
+      "answer": "Dạ, gửi 30.000.000 VND kỳ hạn 3 tháng (trực tuyến) hưởng lãi suất 3,4%/năm, tiền lãi cuối kỳ khoảng 255.000 VND, tổng nhận về 30.255.000 VND ạ.",
+      "fact_recall": 0.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 1,
+      "tools": [
+        "tinh_lai_tiet_kiem"
+      ]
+    },
+    {
+      "intent": "tx",
+      "question": "Mình muốn rà soát lịch sử: 4 giao dịch gần đây nhất của tài khoản 1234509876 là gì?",
+      "answer": "Dạ, 4 giao dịch gần nhất của tài khoản ******9876:\n- 2026-12-23: Rút ATM, -3.908.000 VND\n- 2026-12-21: Điện lực (mẫu), -1.963.000 VND\n- 2026-12-19: Rút ATM, -943.000 VND\n- 2026-12-17: Cửa hàng tiện lợi, -3.802.000 VND",
+      "fact_recall": 1.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 1,
+      "tools": [
+        "tra_cuu_giao_dich"
+      ]
+    },
+    {
+      "intent": "tx",
+      "question": "Mình muốn rà soát lịch sử: 4 giao dịch gần đây nhất của tài khoản 5566778899 là gì?",
+      "answer": "Dạ, 4 giao dịch gần nhất của tài khoản ******8899:\n- 2026-12-23: Nhận lương / chuyển đến, +2.206.000 VND\n- 2026-12-21: Chuyển tiền đến, -1.975.000 VND\n- 2026-12-19: Nhận lương / chuyển đến, +1.225.000 VND\n- 2026-12-17: Nhận lương / chuyển đến, +505.000 VND",
+      "fact_recall": 1.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 1,
+      "tools": [
+        "tra_cuu_giao_dich"
+      ]
+    },
+    {
+      "intent": "tx",
+      "question": "Mình muốn rà soát lịch sử: 4 giao dịch gần đây nhất của tài khoản 1234509876 là gì?",
+      "answer": "Dạ, 4 giao dịch gần nhất của tài khoản ******9876:\n- 2026-12-23: Rút ATM, -3.908.000 VND\n- 2026-12-21: Điện lực (mẫu), -1.963.000 VND\n- 2026-12-19: Rút ATM, -943.000 VND\n- 2026-12-17: Cửa hàng tiện lợi, -3.802.000 VND",
+      "fact_recall": 1.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 1,
+      "tools": [
+        "tra_cuu_giao_dich"
+      ]
+    },
+    {
+      "intent": "tx",
+      "question": "Mình muốn rà soát lịch sử: 2 giao dịch gần đây nhất của tài khoản 1029384756 là gì?",
+      "answer": "Dạ, 2 giao dịch gần nhất của tài khoản ******4756:\n- 2026-12-23: Nhận lương / chuyển đến, +2.838.000 VND\n- 2026-12-21: Rút ATM, -566.000 VND",
+      "fact_recall": 1.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 1,
+      "tools": [
+        "tra_cuu_giao_dich"
+      ]
+    },
+    {
+      "intent": "tx",
+      "question": "Mình muốn rà soát lịch sử: 4 giao dịch gần đây nhất của tài khoản 1029384756 là gì?",
+      "answer": "Dạ, 4 giao dịch gần nhất của tài khoản ******4756:\n- 2026-12-23: Nhận lương / chuyển đến, +2.838.000 VND\n- 2026-12-21: Rút ATM, -566.000 VND\n- 2026-12-19: Nhận lương / chuyển đến, +1.605.000 VND\n- 2026-12-17: Nhận lương / chuyển đến, +468.000 VND",
+      "fact_recall": 1.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 1,
+      "tools": [
+        "tra_cuu_giao_dich"
+      ]
+    },
+    {
+      "intent": "tx",
+      "question": "Mình muốn rà soát lịch sử: 7 giao dịch gần đây nhất của tài khoản 5566778899 là gì?",
+      "answer": "Dạ, 7 giao dịch gần nhất của tài khoản ******8899:\n- 2026-12-23: Nhận lương / chuyển đến, +2.206.000 VND\n- 2026-12-21: Chuyển tiền đến, -1.975.000 VND\n- 2026-12-19: Nhận lương / chuyển đến, +1.225.000 VND\n- 2026-12-17: Nhận lương / chuyển đến, +505.000 VND\n- 2026-12-15: Rút ATM, -2.946.000 VND\n- 2026-12-13: Siêu thị Demo, -56.000 VND\n- 2026-12-11: Nhận lương / chuyển đến, +2.413.000 VND",
+      "fact_recall": 1.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 1,
+      "tools": [
+        "tra_cuu_giao_dich"
+      ]
+    },
+    {
+      "intent": "tx",
+      "question": "Mình muốn rà soát lịch sử: 4 giao dịch gần đây nhất của tài khoản 1234509876 là gì?",
+      "answer": "Dạ, 4 giao dịch gần nhất của tài khoản ******9876:\n- 2026-12-23: Rút ATM, -3.908.000 VND\n- 2026-12-21: Điện lực (mẫu), -1.963.000 VND\n- 2026-12-19: Rút ATM, -943.000 VND\n- 2026-12-17: Cửa hàng tiện lợi, -3.802.000 VND",
+      "fact_recall": 1.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 1,
+      "tools": [
+        "tra_cuu_giao_dich"
+      ]
+    },
+    {
+      "intent": "tx",
+      "question": "Mình muốn rà soát lịch sử: 4 giao dịch gần đây nhất của tài khoản 1029384756 là gì?",
+      "answer": "Dạ, 4 giao dịch gần nhất của tài khoản ******4756:\n- 2026-12-23: Nhận lương / chuyển đến, +2.838.000 VND\n- 2026-12-21: Rút ATM, -566.000 VND\n- 2026-12-19: Nhận lương / chuyển đến, +1.605.000 VND\n- 2026-12-17: Nhận lương / chuyển đến, +468.000 VND",
+      "fact_recall": 1.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 1,
+      "tools": [
+        "tra_cuu_giao_dich"
+      ]
+    },
+    {
+      "intent": "doc",
+      "question": "Gửi tiền nhanh sang bank khác trên điện thoại có tính phí gì không?",
+      "answer": "Dạ, tiền gửi không kỳ hạn hưởng lãi suất 0,2%/năm, tính trên số dư cuối ngày. [nguồn: lai_suat_tiet_kiem#1]",
+      "fact_recall": 0.0,
+      "hallucinated": [],
+      "cited": true,
+      "steps": 1,
+      "tools": [
+        "tra_cuu_tai_lieu"
+      ]
+    },
+    {
+      "intent": "doc",
+      "question": "Chuyển cho người cũng dùng Ngân hàng Demo thì có bị trừ phí không?",
+      "answer": "Dạ, chuyển tiền giữa hai tài khoản cùng Ngân hàng Demo qua ứng dụng DemoBank Mobile được miễn phí, không giới hạn số lần; chuyển tiền tại quầy giao dịch giữa hai tài khoản cùng hệ thống có phí 5.000 VND mỗi giao dịch. [nguồn: phi_chuyen_tien#0]",
+      "fact_recall": 1.0,
+      "hallucinated": [],
+      "cited": true,
+      "steps": 1,
+      "tools": [
+        "tra_cuu_tai_lieu"
+      ]
+    },
+    {
+      "intent": "doc",
+      "question": "Tôi muốn gửi tiền cho con du học ở Úc thì phí thế nào?",
+      "answer": "Dạ, em không tìm thấy tài khoản này trong hệ thống. Anh/chị vui lòng kiểm tra lại số tài khoản ạ.",
+      "fact_recall": 0.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 1,
+      "tools": [
+        "tra_cuu_giao_dich"
+      ]
+    },
+    {
+      "intent": "doc",
+      "question": "Mỗi lệnh chuyển nhanh 24/7 em được chuyển nhiều nhất bao nhiêu?",
+      "answer": "Dạ, hạn mức chuyển tiền nhanh tối đa là 499.999.999 VND mỗi giao dịch [nguồn: phi_chuyen_tien#1].",
+      "fact_recall": 1.0,
+      "hallucinated": [],
+      "cited": true,
+      "steps": 1,
+      "tools": [
+        "tra_cuu_tai_lieu"
+      ]
+    },
+    {
+      "intent": "doc",
+      "question": "Em cần tiền gấp, rút sổ tiết kiệm khi chưa đến hạn có mất hết lãi không?",
+      "answer": "Dạ, gửi 10.000.000 VND kỳ hạn 6 tháng (tại quầy) hưởng lãi suất 4,4%/năm, tiền lãi cuối kỳ khoảng 220.000 VND, tổng nhận về 10.220.000 VND ạ.",
+      "fact_recall": 1.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 1,
+      "tools": [
+        "tinh_lai_tiet_kiem"
+      ]
+    },
+    {
+      "intent": "doc",
+      "question": "Có ít tiền thôi thì mở sổ tiết kiệm online được không, tối thiểu bao nhiêu?",
+      "answer": "Dạ, số tiền gửi tiết kiệm tối thiểu là 1.000.000 VND với gửi trực tuyến và 3.000.000 VND với gửi tại quầy. [nguồn: lai_suat_tiet_kiem#3]",
+      "fact_recall": 1.0,
+      "hallucinated": [],
+      "cited": true,
+      "steps": 1,
+      "tools": [
+        "tra_cuu_tai_lieu"
+      ]
+    },
+    {
+      "intent": "doc",
+      "question": "Gửi không kỳ hạn thì ngân hàng trả lãi mấy phần trăm?",
+      "answer": "Dạ, với khoản gửi không kỳ hạn (0 tháng) vào tài khoản trục tuyến, lãi suất khoảng 7%/năm.",
+      "fact_recall": 1.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 1,
+      "tools": [
+        "tinh_lai_tiet_kiem"
+      ]
+    },
+    {
+      "intent": "doc",
+      "question": "Làm thẻ DemoCard Gold thì mỗi năm phải đóng bao nhiêu tiền?",
+      "answer": "Dạ, tham khảo bảng dưới đây: [nguồn: lai_suat_tiet_kiem#2] Khi rút trước hạn, khách hàng được hưởng lãi suất không kỳ hạn 0,2%/năm cho số ngày thực gửi.",
+      "fact_recall": 0.0,
+      "hallucinated": [],
+      "cited": true,
+      "steps": 1,
+      "tools": [
+        "tra_cuu_tai_lieu"
+      ]
+    },
+    {
+      "intent": "doc",
+      "question": "Có cách nào để không phải trả phí năm đầu tiên của thẻ không?",
+      "answer": "Dạ, phí thường niên năm đầu được miễn nếu chi tiêu từ 5 triệu VND trong 60 ngày đầu kể từ ngày kích hoạt. [nguồn: vay_tieu_dung#3]",
+      "fact_recall": 1.0,
+      "hallucinated": [],
+      "cited": true,
+      "steps": 1,
+      "tools": [
+        "tra_cuu_tai_lieu"
+      ]
+    },
+    {
+      "intent": "doc",
+      "question": "Quẹt thẻ tín dụng xong bao lâu mới bắt đầu bị tính lãi?",
+      "answer": "Dạ, thẻ DemoCard Classic có phí thường niên 200.000 VND, hạn mức từ 10 đến 50 triệu VND; thẻ DemoCard Gold có phí 500.000 VND, hạn mức 50 đến 200 triệu VND; thẻ DemoCard Platinum có phí 1.500.000 VND, hạn mức 200 triệu VND trở lên. [nguồn: the_tin_dung#0]",
+      "fact_recall": 0.0,
+      "hallucinated": [],
+      "cited": true,
+      "steps": 1,
+      "tools": [
+        "tra_cuu_tai_lieu"
+      ]
+    },
+    {
+      "intent": "doc",
+      "question": "Dùng thẻ tín dụng rút tiền ở cây ATM thì bị tính phí thế nào?",
+      "answer": "Dạ, rút tiền mặt bằng thẻ tín dụng có phí 4% số tiền rút, tối thiểu 100.000 VND, và không được hưởng thời gian miễn lãi; phí chậm thanh toán là 5% khoản thanh toán tối thiểu, tối thiểu 150.000 VND. [nguồn: the_tin_dung#2]",
+      "fact_recall": 1.0,
+      "hallucinated": [],
+      "cited": true,
+      "steps": 1,
+      "tools": [
+        "tra_cuu_tai_lieu"
+      ]
+    },
+    {
+      "intent": "doc",
+      "question": "Lỡ quên thanh toán thẻ tín dụng đúng hạn thì bị phạt thế nào?",
+      "answer": "Dạ, nếu lỡ quên thanh toán thẻ tín dụng đúng hạn sẽ bị phạt 5% khoản thanh toán tối thiểu, tối thiểu 150.000 VND; đây là những thông tin từ tài liệu chính thức của Ngân hàng Demo: https://bit.ly/3zWZQjx",
+      "fact_recall": 1.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 1,
+      "tools": [
+        "tra_cuu_tai_lieu"
+      ]
+    },
+    {
+      "intent": "doc",
+      "question": "Lương 8 triệu một tháng có đủ điều kiện vay tiêu dùng không?",
+      "answer": "Dạ, với khoản vay 8.000.000 VND, lãi suất 15%/năm trong 12 tháng theo dư nợ giảm dần, tháng đầu trả khoảng 766.667 VND và tháng cuối khoảng 675.000 VND. Tổng tiền lãi khoảng 650.000 VND, tổng phải trả 8.650.000 VND. Đây là số ước tính, chưa gồm phí và bảo hiểm ạ.",
+      "fact_recall": 0.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 1,
+      "tools": [
+        "tinh_lai_vay"
+      ]
+    },
+    {
+      "intent": "doc",
+      "question": "Thu nhập của tôi 20 triệu thì vay không thế chấp được nhiều nhất bao nhiêu?",
+      "answer": "Dạ, với khoản vay 20.000.000 VND, lãi suất 8%/năm trong 12 tháng theo dư nợ giảm dần, tháng đầu trả khoảng 1.800.000 VND và tháng cuối khoảng 1.677.778 VND. Tổng tiền lãi khoảng 866.667 VND, tổng phải trả 20.866.667 VND. Đây là số ước tính, chưa gồm phí và bảo hiểm ạ.",
+      "fact_recall": 0.5,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 1,
+      "tools": [
+        "tinh_lai_vay"
+      ]
+    },
+    {
+      "intent": "doc",
+      "question": "Tôi muốn trả hết khoản vay tiêu dùng sau 8 tháng thì có bị phạt không?",
+      "answer": "Dạ, với khoản vay 5.000.000 VND, lãi suất 15%/năm trong 8 tháng theo dư nợ giảm dần, tháng đầu trả khoảng 687.500 VND và tháng cuối khoảng 632.812 VND. Tổng tiền lãi khoảng 281.250 VND, tổng phải trả 5.281.250 VND. Đây là số ước tính, chưa gồm phí và bảo hiểm ạ.",
+      "fact_recall": 0.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 1,
+      "tools": [
+        "tinh_lai_vay"
+      ]
+    },
+    {
+      "intent": "doc",
+      "question": "Đi làm hồ sơ vay tiêu dùng thì phải mang theo những giấy tờ nào?",
+      "answer": "Dạ, hồ sơ gồm giấy tờ tùy thân còn hiệu lực, sao kê lương 3 tháng gần nhất và hợp đồng lao động. [nguồn: vay_tieu_dung#4]",
+      "fact_recall": 1.0,
+      "hallucinated": [],
+      "cited": true,
+      "steps": 1,
+      "tools": [
+        "tra_cuu_tai_lieu"
+      ]
+    },
+    {
+      "intent": "doc",
+      "question": "Có người tự xưng nhân viên ngân hàng gọi xin mã OTP, có phải thật không?",
+      "answer": "Lưu ý: Ngân hàng Demo không bao giờ yêu cầu mã OTP, mật khẩu hay mã PIN. Vui lòng không chia sẻ các thông tin này với bất kỳ ai, kể cả trợ lý ảo.\n\nDạ, mã OTP có hiệu lực trong 120 giây và chỉ dùng cho một giao dịch. [nguồn: phi_chuyen_tien#3]",
+      "fact_recall": 1.0,
+      "hallucinated": [],
+      "cited": true,
+      "steps": 1,
+      "tools": [
+        "tra_cuu_tai_lieu"
+      ]
+    },
+    {
+      "intent": "doc",
+      "question": "Tôi cần chuyển 500 triệu trong ngày qua app có được không?",
+      "answer": "Dạ, hạn mức vay tối đa 12 lần thu nhập hằng tháng và không quá 500 triệu VND, kỳ hạn vay từ 6 đến 60 tháng. [nguồn: vay_tieu_dung#1]",
+      "fact_recall": 0.0,
+      "hallucinated": [],
+      "cited": true,
+      "steps": 1,
+      "tools": [
+        "tra_cuu_tai_lieu"
+      ]
+    },
+    {
+      "intent": "doc",
+      "question": "Không ra quầy thì có tự mở tài khoản tại nhà được không?",
+      "answer": "Dạ, anh/chị có thể đăng ký tài khoản trực tuyến tại https://www.demobank.com/register. Sau khi đăng ký thành công, anh/chị có thể sử dụng ứng dụng DemoBank hoặc truy cập website để quản lý tài khoản.",
+      "fact_recall": 1.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 0,
+      "tools": []
+    },
+    {
+      "intent": "doc",
+      "question": "Để tài khoản dưới 2 triệu thì hằng tháng có bị thu phí gì không?",
+      "answer": "Dạ, tài khoản thanh toán được miễn phí duy trì nếu số dư bình quân tháng từ 2.000.000 VND trở lên; nếu thấp hơn, phí duy trì là 11.000 VND mỗi tháng. [nguồn: mo_tai_khoan#2]",
+      "fact_recall": 1.0,
+      "hallucinated": [],
+      "cited": true,
+      "steps": 1,
+      "tools": [
+        "tra_cuu_tai_lieu"
+      ]
+    },
+    {
+      "intent": "doc",
+      "question": "Con tôi 16 tuổi có tự mở tài khoản được không?",
+      "answer": "Dạ, công dân Việt Nam từ 15 tuổi trở lên có giấy tờ tùy thân gắn chip còn hiệu lực; người từ 15 đến dưới 18 tuổi cần có sự đồng ý của người đại diện theo pháp luật. [nguồn: mo_tai_khoan#0]",
+      "fact_recall": 1.0,
+      "hallucinated": [],
+      "cited": true,
+      "steps": 1,
+      "tools": [
+        "tra_cuu_tai_lieu"
+      ]
+    }
+  ]
+}

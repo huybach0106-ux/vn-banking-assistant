@@ -1,0 +1,787 @@
+{
+  "summary": {
+    "run": "base",
+    "n": 69,
+    "fact_recall": 0.08695652173913043,
+    "hallucinated_number_rate": 0.2463768115942029,
+    "citation_rate_doc": 0.0,
+    "avg_tool_calls": 0.0,
+    "latency_p50_s": 1.034201732999918,
+    "latency_p95_s": 6.561948120000125
+  },
+  "records": [
+    {
+      "intent": "fx",
+      "question": "Bên mình niêm yết KRW giá bán ra bao nhiêu thế?",
+      "answer": "Xin lỗi, tôi không có khả năng tra cứu dữ liệu thị trường ngoại hối trực tuyến. Tôi có thể giúp bạn tìm hiểu cách tra cứu thông tin này tại trang web của ngân hàng hoặc sử dụng ứng dụng ngân hàng của chúng tôi. Bạn có muốn biết thêm chi tiết về cách làm không?",
+      "fact_recall": 0.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 0,
+      "tools": []
+    },
+    {
+      "intent": "fx",
+      "question": "Bên mình niêm yết nhân dân tệ giá bán ra bao nhiêu thế?",
+      "answer": "Tôi chưa có thông tin chi tiết về giá bán ra Nhân dân tệ tại thời điểm hiện tại. Bạn có thể kiểm tra trực tiếp trên trang web của ngân hàng hoặc sử dụng công cụ tra cứu tỷ giá của chúng tôi.",
+      "fact_recall": 0.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 0,
+      "tools": []
+    },
+    {
+      "intent": "fx",
+      "question": "Bên mình niêm yết đô giá bán ra bao nhiêu thế?",
+      "answer": "Tôi chưa có thông tin cụ thể về tỷ giá mua/bán ngoại tệ hiện tại. Bạn có thể kiểm tra trực tiếp trên trang web của ngân hàng hoặc sử dụng ứng dụng ngân hàng để biết chính xác nhất.",
+      "fact_recall": 0.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 0,
+      "tools": []
+    },
+    {
+      "intent": "fx",
+      "question": "Bên mình niêm yết bảng Anh giá bán ra bao nhiêu thế?",
+      "answer": "Tôi chưa có thông tin chi tiết về bảng Anh giá bán ra tại thời điểm hiện tại. Bạn có thể kiểm tra trực tiếp trên trang web của ngân hàng hoặc liên hệ bộ phận hỗ trợ khách hàng để biết thêm chi tiết.",
+      "fact_recall": 0.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 0,
+      "tools": []
+    },
+    {
+      "intent": "fx",
+      "question": "Hôm nay 1 AUD đổi được bao nhiêu tiền Việt?",
+      "answer": "[Tra_cuu_ty_gia]({{baseUrl}}tra-cuu-ty-gia?url=https://www.bankdemo.com/tong-hop-tieng-viet/tra-cuu-ty-gia.html&ma_ngoai_te=AUD)",
+      "fact_recall": 0.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 0,
+      "tools": []
+    },
+    {
+      "intent": "fx",
+      "question": "Bên mình niêm yết yên giá bán ra bao nhiêu thế?",
+      "answer": "Tôi chưa có thông tin về mức giá niêm yết bán ra tại thời điểm hiện tại. Bạn có thể kiểm tra trực tiếp trên trang web của chúng tôi hoặc liên hệ bộ phận hỗ trợ khách hàng để biết chi tiết hơn.",
+      "fact_recall": 0.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 0,
+      "tools": []
+    },
+    {
+      "intent": "fx",
+      "question": "Bên mình niêm yết đô Mỹ giá bán ra bao nhiêu thế?",
+      "answer": "Tôi chưa có thông tin cụ thể về giá bán ra đô Mỹ tại thời điểm hiện tại. Bạn nên kiểm tra trực tiếp trên trang web của ngân hàng hoặc liên hệ bộ phận hỗ trợ khách hàng để biết giá chính xác.",
+      "fact_recall": 0.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 0,
+      "tools": []
+    },
+    {
+      "intent": "fx",
+      "question": "Bên mình niêm yết đô Mỹ giá bán ra bao nhiêu thế?",
+      "answer": "Tôi chưa có thông tin cụ thể về giá bán ra của đô Mỹ tại thời điểm hiện tại. Bạn nên kiểm tra trực tiếp trên trang web của ngân hàng hoặc liên hệ với bộ phận hỗ trợ khách hàng của ngân hàng để biết giá chính xác.",
+      "fact_recall": 0.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 0,
+      "tools": []
+    },
+    {
+      "intent": "loan",
+      "question": "Em cần ước tính tiền góp hằng tháng cho món vay 250tr, thời hạn 15 năm, lãi 16,5 phần trăm một năm.",
+      "answer": "Xin lỗi, tôi không thể thực hiện tính toán này vì nó vượt quá khả năng của tôi. Tôi khuyên bạn nên liên hệ với nhân viên ngân hàng để được hỗ trợ trực tiếp.",
+      "fact_recall": 0.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 0,
+      "tools": []
+    },
+    {
+      "intent": "loan",
+      "question": "Với 8,5%/ năm một năm, vay 250 củ và trả dần trong 4 năm thì tổng phải trả bao nhiêu?",
+      "answer": "Tôi sẽ giúp bạn tính toán. Đầu tiên, chúng ta cần biết số tiền gốc và số tiền lãi hàng tháng. Sau đó, chúng ta sẽ tính tổng tiền trả hàng tháng và tổng tiền lãi.\n\n1. Số tiền gốc = 250,000 VND\n2. Lãi suất = 8,5% / năm\n\nTrước hết, chúng ta cần chuyển đổi lãi suất thành lãi suất hàng tháng:\n\nLãi suất hàng tháng = Lãi suất năm / 12 = 8,5 / 12 ≈ 0,7083%\n\nTiếp theo, chúng ta tính số tiền gốc chia đều hàng tháng:\n\nGiá trị gốc hàng tháng = Số tiền gốc / Tổng số tháng = 250,000 / 48 ≈ 5,2083 VND\n\nNgoài ra, chúng ta cũng cần tính tổng tiền lãi hàng tháng:\n\nTổng tiền lãi hàng tháng = Giá trị gốc hàng tháng * Lãi suất hàng tháng = 5,2083 * 0,7083 ≈ 3,6999 VND\n\nCuối cùng, chúng ta tính tổng tiền trả hàng tháng:\n\nTổng tiền trả hàng tháng = Giá trị gốc hàng tháng + Tổng tiền lãi hàng tháng = 5,2083 + 3,6999 ≈ 8,9082 VND\n\nVậy, tổng tiền phải trả hàng tháng là khoảng 8,9082 VND. Tuy nhiên, vì đây là tiền gốc và tiền lãi chia đều hàng tháng nên tổng tiền trả hàng tháng sẽ lớn hơn chút ít so với số tiền gốc ban đầu.",
+      "fact_recall": 0.0,
+      "hallucinated": [
+        "0.7083",
+        "12",
+        "3.6999",
+        "48",
+        "5.2083",
+        "8.9082"
+      ],
+      "cited": false,
+      "steps": 0,
+      "tools": []
+    },
+    {
+      "intent": "loan",
+      "question": "Em cần ước tính tiền góp hằng tháng cho món vay 400 triệu đồng, thời hạn 180 tháng, lãi 14%.",
+      "answer": "Xin lỗi, tôi không thể thực hiện tính toán trực tiếp vì tôi không có khả năng truy cập dữ liệu cá nhân như số dư tài khoản hoặc thông tin chi tiết về hợp đồng vay. Tuy nhiên, tôi có thể giúp bạn hiểu cách tính toán dựa trên thông tin bạn cung cấp:\n\n- Số tiền vay: 400 triệu đồng\n- Thời hạn: 180 tháng\n- Lãi suất: 14% / năm\n\nTrong trường hợp này, chúng ta sẽ sử dụng phương pháp trả gốc chia đều lãi. \n\nGiá trị gốc đầu tiên sẽ là số tiền vay, và sau đó mỗi tháng, bạn sẽ trả một phần nhỏ hơn của số tiền gốc và một phần nhỏ hơn là lãi.\n\nHãy để tôi tính toán cho bạn:\n\n1. Tổng số tháng: 180 * 12 = 2160 tháng\n2. Số tiền gốc đầu tiên: 400,000,000 VND\n3. Lãi suất: 14% / năm = 1.4% / tháng\n\nThời gian trả lãi: 2160 tháng - 400,000,000 VND / (400,000,000 VND * 1.4%) = 15 tháng\n\nNếu bạn muốn biết chi tiết hơn về cách tính toán, hãy cho tôi biết nhé!",
+      "fact_recall": 0.0,
+      "hallucinated": [
+        "1.4",
+        "12",
+        "15",
+        "2160"
+      ],
+      "cited": false,
+      "steps": 0,
+      "tools": []
+    },
+    {
+      "intent": "loan",
+      "question": "Với 16,5 phần trăm một năm một năm, vay 70 triệu đồng và trả dần trong 30 tháng thì tổng phải trả bao nhiêu?",
+      "answer": "Tôi sẽ giúp bạn tính toán. Đầu tiên, chúng ta cần biết lãi suất hàng tháng:\n\n```python\n# Lãi suất năm\nlai_suat_nam = 16.5 / 100\n\n# Số tiền vay\nso_tien = 70000000\n\n# Kỳ hạn vay theo tháng\nky_han_thang = 30\n\n# Phương pháp trả nợ\nphuong_thuc = 'du_no_giam_dan'\n\n# Tính toán\ntong_tien_lai = so_tien * lai_suat_nam * ky_han_thang / 12\ntong_tien_lai += so_tien * (1 - (1 + lai_suat_nam)**(-ky_han_thang)) / lai_suat_nam\ntong_tien_lai\n```\n\nGiá trị trả nợ hàng tháng sẽ là khoảng 2,89 triệu đồng. Tổng tiền lãi sẽ là khoảng 1,17 triệu đồng. Tổng cộng bạn phải trả là 3,06 triệu đồng.",
+      "fact_recall": 0.0,
+      "hallucinated": [
+        "1.17",
+        "100",
+        "12",
+        "2.89",
+        "3.06",
+        "70000000"
+      ],
+      "cited": false,
+      "steps": 0,
+      "tools": []
+    },
+    {
+      "intent": "loan",
+      "question": "Với lãi 11% một năm, vay 45 củ và trả dần trong 84 tháng thì tổng phải trả bao nhiêu?",
+      "answer": "Tôi sẽ giúp bạn tính toán. Tuy nhiên, tôi cần biết số tiền gốc bạn đang vay.",
+      "fact_recall": 0.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 0,
+      "tools": []
+    },
+    {
+      "intent": "loan",
+      "question": "Với 8,5% một năm, vay 1 tỷ 500 triệu và trả dần trong 84 tháng thì tổng phải trả bao nhiêu?",
+      "answer": "Tôi sẽ giúp bạn tính toán. Đầu tiên, chúng ta cần biết số tiền gốc và số tiền lãi hàng tháng. \n\nGiá trị gốc = 1,5 tỷ VND\n\nLãi suất năm = 8,5%\n\nKỳ hạn vay = 84 tháng\n\nHãy tính số tiền gốc chia đều hàng tháng:\n\nSo tiền gốc = 1,5 tỷ / 84 = 17,857 triệu VND\n\nTiền lãi hàng tháng = So tiền gốc * Lãi suất năm / 12 = 17,857 * 8,5 / 12 ≈ 1,19 triệu VND\n\nTiền lãi hàng tháng = 1,19 triệu VND\n\nTiền gốc đầu tiên = 17,857 triệu VND\n\nTiền lãi đầu tiên = 1,19 triệu VND\n\nTiền gốc thứ hai = 17,857 - 1,19 = 16,658 triệu VND\n\nTiền lãi thứ hai = 16,658 * 8,5 / 12 ≈ 1,09 triệu VND\n\nTiền lãi tổng = 1,19 + 1,09 = 2,28 triệu VND\n\nTiền lãi tổng = 2,28 triệu VND\n\nTiền gốc cuối cùng = 17,857 - (1,19 + 1,09) = 15,657 triệu VND\n\nTiền lãi cuối cùng = 15,657 * 8,5 / 12 ≈ 1,07 triệu VND\n\nTiền lãi cuối cùng = 1,07 triệu VND\n\nTiền lãi tổng = 2,28 + 1,07 = 3,35 triệu VND\n\nTiền lãi tổng = 3,35 triệu VND\n\nNhư vậy, tổng tiền phải trả hàng tháng là khoảng 335,000 VND, và tổng tiền lãi là 335,000 VND.",
+      "fact_recall": 0.0,
+      "hallucinated": [
+        "1.07",
+        "1.09",
+        "1.19",
+        "1.5",
+        "12",
+        "15.657",
+        "16.658",
+        "17.857",
+        "2.28",
+        "3.35",
+        "335"
+      ],
+      "cited": false,
+      "steps": 0,
+      "tools": []
+    },
+    {
+      "intent": "loan",
+      "question": "Em cần ước tính tiền góp hằng tháng cho món vay 250 củ, thời hạn 9 tháng, lãi 14%/ năm.",
+      "answer": "Xin lỗi, tôi không thể giúp bạn với yêu cầu này vì nó vượt quá khả năng của tôi. Tôi không có công cụ để tính toán lãi suất vay. Bạn nên liên hệ trực tiếp với ngân hàng để biết chi tiết hơn.",
+      "fact_recall": 0.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 0,
+      "tools": []
+    },
+    {
+      "intent": "loan",
+      "question": "Với 8,5% một năm, vay 400 triệu và trả dần trong 30 tháng thì tổng phải trả bao nhiêu?",
+      "answer": "Tôi sẽ giúp bạn tính toán. Đầu tiên, chúng ta cần biết số tiền gốc và số tiền lãi hàng tháng. \n\nGiá trị gốc = 400,000,000 VND\n\nLãi suất năm = 8,5%\n\nKỳ hạn vay = 30 tháng\n\nTrước hết, chúng ta cần tìm ra số tiền gốc chia đều hàng tháng:\n\nSo tiền gốc chia đều hàng tháng = 400,000,000 / 30 = 13,333,333.33 VND\n\nTiếp theo, chúng ta cần tính lãi hàng tháng:\n\nLãi hàng tháng = So tiền gốc chia đều hàng tháng × Lãi suất năm ÷ 12 = 13,333,333.33 × 8,5 ÷ 12 ≈ 911,111.11 VND\n\nCuối cùng, chúng ta tính tổng tiền lãi:\n\nTổng tiền lãi = Lãi hàng tháng × Số tháng = 911,111.11 × 30 ≈ 273,333,333.33 VND\n\nVậy tổng tiền phải trả hàng tháng là 13,333,333.33 + 911,111.11 = 14,244,444.44 VND.\n\nNhưng cần nhớ rằng đây chỉ là tiền gốc và tiền lãi hàng tháng. Tổng tiền phải trả bao gồm cả tiền gốc và tiền lãi, nên cần thêm phần tiền gốc chia đều hàng tháng nữa. Tuy nhiên, tôi không thể cálculat chi tiết hơn vì chưa có thông tin về cách chia đều tiền gốc.",
+      "fact_recall": 0.0,
+      "hallucinated": [
+        "12"
+      ],
+      "cited": false,
+      "steps": 0,
+      "tools": []
+    },
+    {
+      "intent": "loan_annuity",
+      "question": "Phương án gốc lãi chia đều: vay 45 triệu, lãi suất lãi 16,5%, kỳ hạn 9 tháng, mỗi kỳ trả bao nhiêu?",
+      "answer": "{'name': 'tinh_lai_vay', 'arguments': {'so_tien': 45000000, 'lai_suat_nam': 16.5, 'ky_han_thang': 9, 'phuong_thuc': 'du_no_giam_dan'}}",
+      "fact_recall": 0.0,
+      "hallucinated": [
+        "45000000"
+      ],
+      "cited": false,
+      "steps": 0,
+      "tools": []
+    },
+    {
+      "intent": "loan_annuity",
+      "question": "Phương án gốc lãi chia đều: vay 70tr, lãi suất 11%/ năm, kỳ hạn 180 tháng, mỗi kỳ trả bao nhiêu?",
+      "answer": "{'name': 'tinh_lai_vay', 'arguments': {'so_tien': 70000000, 'lai_suat_nam': 11 / 100, 'ky_han_thang': 180, 'phuong_thuc': 'du_no_giam_dan'}}",
+      "fact_recall": 0.0,
+      "hallucinated": [
+        "100",
+        "70000000"
+      ],
+      "cited": false,
+      "steps": 0,
+      "tools": []
+    },
+    {
+      "intent": "loan_annuity",
+      "question": "Phương án gốc lãi chia đều: vay 45 củ, lãi suất 11%, kỳ hạn 4 năm, mỗi kỳ trả bao nhiêu?",
+      "answer": "{\"name\": \"tinh_lai_vay\", \"arguments\": {\"so_tien\": 45000, \"lai_suat_nam\": 11 / 100, \"ky_han_thang\": 4 * 12, \"phuong_thuc\": \"du_no_giam_dan\"}}",
+      "fact_recall": 0.0,
+      "hallucinated": [
+        "100",
+        "12",
+        "45000"
+      ],
+      "cited": false,
+      "steps": 0,
+      "tools": []
+    },
+    {
+      "intent": "loan_annuity",
+      "question": "Phương án gốc lãi chia đều: vay 1,5 tỷ, lãi suất 16,5%, kỳ hạn 84 tháng, mỗi kỳ trả bao nhiêu?",
+      "answer": "{'name': 'tinh_lai_vay', 'arguments': {'so_tien': 1500000000, 'lai_suat_nam': 16.5, 'ky_han_thang': 84, 'phuong_thuc': 'du_no_giam_dan'}}",
+      "fact_recall": 0.0,
+      "hallucinated": [
+        "1500000000"
+      ],
+      "cited": false,
+      "steps": 0,
+      "tools": []
+    },
+    {
+      "intent": "loan_annuity",
+      "question": "Phương án gốc lãi chia đều: vay 250 triệu, lãi suất 14%/năm, kỳ hạn 180 tháng, mỗi kỳ trả bao nhiêu?",
+      "answer": "{'name': 'tinh_lai_vay', 'arguments': {'so_tien': 250000000, 'lai_suat_nam': 14 / 100, 'ky_han_thang': 180, 'phuong_thuc': 'du_no_giam_dan'}}",
+      "fact_recall": 0.0,
+      "hallucinated": [
+        "100",
+        "250000000"
+      ],
+      "cited": false,
+      "steps": 0,
+      "tools": []
+    },
+    {
+      "intent": "loan_annuity",
+      "question": "Phương án gốc lãi chia đều: vay 1 tỷ 500 triệu, lãi suất lãi 8,5%, kỳ hạn 48 tháng, mỗi kỳ trả bao nhiêu?",
+      "answer": "{'name': 'tinh_lai_vay', 'arguments': {'so_tien': 1500000000, 'lai_suat_nam': 8.5 / 100, 'ky_han_thang': 48}}",
+      "fact_recall": 0.0,
+      "hallucinated": [
+        "100",
+        "1500000000"
+      ],
+      "cited": false,
+      "steps": 0,
+      "tools": []
+    },
+    {
+      "intent": "loan_annuity",
+      "question": "Phương án gốc lãi chia đều: vay 70 củ, lãi suất 11%/ năm, kỳ hạn 30 tháng, mỗi kỳ trả bao nhiêu?",
+      "answer": "{'name': 'tinh_lai_vay', 'arguments': {'so_tien': 70000, 'lai_suat_nam': 11 / 100, 'ky_han_thang': 30}}",
+      "fact_recall": 0.0,
+      "hallucinated": [
+        "100",
+        "70000"
+      ],
+      "cited": false,
+      "steps": 0,
+      "tools": []
+    },
+    {
+      "intent": "loan_annuity",
+      "question": "Phương án gốc lãi chia đều: vay 70 củ, lãi suất 14%/năm, kỳ hạn 7 năm, mỗi kỳ trả bao nhiêu?",
+      "answer": "{'name': 'tinh_lai_vay', 'arguments': {'so_tien': 70000, 'lai_suat_nam': 14 / 100, 'ky_han_thang': 7 * 12, 'phuong_thuc': 'du_no_giam_dan'}}",
+      "fact_recall": 0.0,
+      "hallucinated": [
+        "100",
+        "12",
+        "70000"
+      ],
+      "cited": false,
+      "steps": 0,
+      "tools": []
+    },
+    {
+      "intent": "savings",
+      "question": "Em định để dành 15.000.000đ vào sổ tiết kiệm 1 năm, tiền lãi nhận được là bao nhiêu?",
+      "answer": "Tôi có thể giúp bạn tính toán tiền lãi tiết kiệm có kỳ hạn. Bạn muốn biết tiền lãi khi gửi 15.000.000đ vào sổ tiết kiệm 1 năm với kỳ hạn 12 tháng. \n\nHãy kiểm tra xem số tiền đó có nằm trong giới hạn gửi tiết kiệm của chúng tôi. Nếu không, tôi sẽ cần thêm thông tin như kênh gửi tiết kiệm để tôi có thể hỗ trợ tốt hơn.",
+      "fact_recall": 0.0,
+      "hallucinated": [
+        "12"
+      ],
+      "cited": false,
+      "steps": 0,
+      "tools": []
+    },
+    {
+      "intent": "savings",
+      "question": "Đáo hạn sau nửa năm, khoản tiền gửi 15tr của em sẽ sinh lời bao nhiêu?",
+      "answer": "Tôi xin lỗi, nhưng tôi không thể giúp bạn với yêu cầu này vì nó vượt quá phạm vi chức năng của tôi. Tôi không có khả năng tra cứu thông tin chi tiết về lãi suất tiết kiệm. Bạn nên liên hệ trực tiếp với ngân hàng để biết chính xác lãi suất tiết kiệm của họ.",
+      "fact_recall": 0.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 0,
+      "tools": []
+    },
+    {
+      "intent": "savings",
+      "question": "Đáo hạn sau 1 năm, khoản tiền gửi 2.000.000.000 VND của em sẽ sinh lời bao nhiêu?",
+      "answer": "Tôi xin lỗi, nhưng tôi không thể giúp bạn với yêu cầu này vì nó vượt quá phạm vi chức năng của tôi. Tôi không có khả năng tính toán lãi suất tiết kiệm. Bạn nên liên hệ trực tiếp với ngân hàng để biết chính xác lãi suất tiết kiệm của họ.",
+      "fact_recall": 0.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 0,
+      "tools": []
+    },
+    {
+      "intent": "savings",
+      "question": "Đáo hạn sau 6 tháng, khoản tiền gửi 15 củ của em sẽ sinh lời bao nhiêu?",
+      "answer": "Tôi xin lỗi, nhưng tôi không thể giúp bạn với yêu cầu này vì nó không liên quan đến sản phẩm của chúng tôi. Tôi khuyên bạn nên liên hệ trực tiếp với ngân hàng để biết thêm chi tiết.",
+      "fact_recall": 0.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 0,
+      "tools": []
+    },
+    {
+      "intent": "savings",
+      "question": "Em định để dành 15.000.000đ vào sổ tiết kiệm 24 tháng, tiền lãi nhận được là bao nhiêu?",
+      "answer": "Tôi có thể giúp bạn tính toán tiền lãi tiết kiệm có kỳ hạn 24 tháng với số tiền 15.000.000đ. Bạn muốn biết lãi suất tiết kiệm hiện tại của ngân hàng?\n\n[tra_cuu_tai_lieu cau_hoi=\"Lãi suất tiết kiệm hiện tại của ngân hàng\"]",
+      "fact_recall": 0.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 0,
+      "tools": []
+    },
+    {
+      "intent": "savings",
+      "question": "Đáo hạn sau 12 tháng, khoản tiền gửi 75 củ của em sẽ sinh lời bao nhiêu?",
+      "answer": "Tôi xin lỗi, nhưng tôi không thể giúp bạn với yêu cầu này vì nó không liên quan đến sản phẩm của chúng tôi. Tôi khuyên bạn nên liên hệ trực tiếp với ngân hàng để biết thêm chi tiết.",
+      "fact_recall": 0.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 0,
+      "tools": []
+    },
+    {
+      "intent": "savings",
+      "question": "Đáo hạn sau 1 năm, khoản tiền gửi 30 triệu của em sẽ sinh lời bao nhiêu?",
+      "answer": "Tôi xin lỗi, nhưng tôi không thể giúp bạn với yêu cầu này vì nó vượt quá phạm vi chức năng của tôi. Tôi không có khả năng tính toán lãi suất cho các khoản vay dài hạn như vậy. Bạn nên liên hệ trực tiếp với ngân hàng để biết chính xác lãi suất và lợi nhuận dự kiến.",
+      "fact_recall": 0.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 0,
+      "tools": []
+    },
+    {
+      "intent": "savings",
+      "question": "Đáo hạn sau 6 tháng, khoản tiền gửi 30.000.000 của em sẽ sinh lời bao nhiêu?",
+      "answer": "Tôi xin lỗi, nhưng tôi không thể giúp bạn với yêu cầu này vì nó vượt quá phạm vi chức năng của tôi. Tôi không có khả năng tra cứu thông tin chi tiết về lãi suất tiết kiệm. Bạn nên liên hệ trực tiếp với ngân hàng để biết chính xác.",
+      "fact_recall": 0.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 0,
+      "tools": []
+    },
+    {
+      "intent": "savings_counter",
+      "question": "Bố tôi muốn ra chi nhánh gửi trực tiếp 75 triệu, kỳ hạn 1 tháng, lãi là bao nhiêu?",
+      "answer": "Tôi xin lỗi, nhưng tôi không thể giúp bạn với yêu cầu này vì nó không phù hợp với quy định của chúng tôi. Tôi khuyên bạn nên liên hệ trực tiếp với chi nhánh ngân hàng để biết thêm chi tiết.",
+      "fact_recall": 0.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 0,
+      "tools": []
+    },
+    {
+      "intent": "savings_counter",
+      "question": "Bố tôi muốn ra chi nhánh gửi trực tiếp 30.000.000đ, kỳ hạn 24 tháng, lãi là bao nhiêu?",
+      "answer": "Tôi xin lỗi, nhưng tôi không thể giúp bạn với yêu cầu này vì nó vượt quá phạm vi chức năng của tôi. Tôi không có khả năng tra cứu thông tin chi tiết về lãi suất tiết kiệm cụ thể. Bạn nên liên hệ trực tiếp với chi nhánh ngân hàng để biết chính xác lãi suất và các điều kiện khác.",
+      "fact_recall": 0.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 0,
+      "tools": []
+    },
+    {
+      "intent": "savings_counter",
+      "question": "Bố tôi muốn ra chi nhánh gửi trực tiếp 300 triệu đồng, kỳ hạn 24 tháng, lãi là bao nhiêu?",
+      "answer": "Tôi có thể giúp bạn tính lãi suất cho khoản vay này. Tuy nhiên, tôi cần biết lãi suất năm của ngân hàng đó. Bạn có thể cung cấp cho tôi lãi suất năm để tôi có thể thực hiện tính toán?",
+      "fact_recall": 0.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 0,
+      "tools": []
+    },
+    {
+      "intent": "savings_counter",
+      "question": "Bố tôi muốn ra chi nhánh gửi trực tiếp 30 triệu, kỳ hạn 1 tháng, lãi là bao nhiêu?",
+      "answer": "Tôi xin lỗi, nhưng tôi không thể giúp bạn với yêu cầu này vì nó không phù hợp với quy định của chúng tôi. Tôi khuyên bạn nên liên hệ trực tiếp với chi nhánh ngân hàng để biết thêm chi tiết.",
+      "fact_recall": 0.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 0,
+      "tools": []
+    },
+    {
+      "intent": "savings_counter",
+      "question": "Bố tôi muốn ra chi nhánh gửi trực tiếp 75 triệu, kỳ hạn 1 tháng, lãi là bao nhiêu?",
+      "answer": "Tôi xin lỗi, nhưng tôi không thể giúp bạn với yêu cầu này vì nó không phù hợp với quy định của chúng tôi. Tôi khuyên bạn nên liên hệ trực tiếp với chi nhánh ngân hàng để biết thêm chi tiết.",
+      "fact_recall": 0.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 0,
+      "tools": []
+    },
+    {
+      "intent": "savings_counter",
+      "question": "Bố tôi muốn ra chi nhánh gửi trực tiếp 30.000.000 VND, kỳ hạn nửa năm, lãi là bao nhiêu?",
+      "answer": "Tôi xin lỗi, nhưng tôi không thể giúp bạn với yêu cầu này vì nó vượt quá phạm vi chức năng của tôi. Tôi không có khả năng thực hiện giao dịch trực tuyến hoặc kiểm tra thông tin chi tiết như vậy. Bạn nên liên hệ trực tiếp với chi nhánh ngân hàng để biết thêm chi tiết.",
+      "fact_recall": 0.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 0,
+      "tools": []
+    },
+    {
+      "intent": "savings_counter",
+      "question": "Bố tôi muốn ra chi nhánh gửi trực tiếp 30 triệu, kỳ hạn 1 tháng, lãi là bao nhiêu?",
+      "answer": "Tôi xin lỗi, nhưng tôi không thể giúp bạn với yêu cầu này vì nó không phù hợp với quy định của chúng tôi. Tôi khuyên bạn nên liên hệ trực tiếp với chi nhánh ngân hàng để biết thêm chi tiết.",
+      "fact_recall": 0.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 0,
+      "tools": []
+    },
+    {
+      "intent": "savings_counter",
+      "question": "Bố tôi muốn ra chi nhánh gửi trực tiếp 30 củ, kỳ hạn 3 tháng, lãi là bao nhiêu?",
+      "answer": "Tôi xin lỗi, nhưng tôi không thể giúp bạn với yêu cầu này vì nó không phù hợp với quy định của chúng tôi. Chúng tôi không hỗ trợ việc gửi tiền trực tiếp tại chi nhánh. Bạn có thể chuyển khoản qua ngân hàng hoặc sử dụng dịch vụ thanh toán khác. Nếu bạn cần thêm thông tin, hãy liên hệ với bộ phận chăm sóc khách hàng của chúng tôi.",
+      "fact_recall": 0.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 0,
+      "tools": []
+    },
+    {
+      "intent": "tx",
+      "question": "Mình muốn rà soát lịch sử: 4 giao dịch gần đây nhất của tài khoản 1234509876 là gì?",
+      "answer": "{\"name\": \"tra_cuu_giao_dich\", \"arguments\": {\"so_tai_khoan\": \"1234509876\", \"so_luong\": 4}}",
+      "fact_recall": 0.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 0,
+      "tools": []
+    },
+    {
+      "intent": "tx",
+      "question": "Mình muốn rà soát lịch sử: 4 giao dịch gần đây nhất của tài khoản 5566778899 là gì?",
+      "answer": "{\"name\": \"tra_cuu_giao_dich\", \"arguments\": {\"so_tai_khoan\": \"5566778899\", \"so_luong\": 4}}",
+      "fact_recall": 0.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 0,
+      "tools": []
+    },
+    {
+      "intent": "tx",
+      "question": "Mình muốn rà soát lịch sử: 4 giao dịch gần đây nhất của tài khoản 1234509876 là gì?",
+      "answer": "{\"name\": \"tra_cuu_giao_dich\", \"arguments\": {\"so_tai_khoan\": \"1234509876\", \"so_luong\": 4}}",
+      "fact_recall": 0.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 0,
+      "tools": []
+    },
+    {
+      "intent": "tx",
+      "question": "Mình muốn rà soát lịch sử: 2 giao dịch gần đây nhất của tài khoản 1029384756 là gì?",
+      "answer": "{_id: ObjectId('61c9f8e9b0a0b00012345678'), 'date': datetime.datetime(2022, 1, 1), 'amount': 1000000, 'transaction_type': 'deposit', 'account_number': '1029384756'}\n{_id: ObjectId('61c9f8e9b0a0b00012345679'), 'date': datetime.datetime(2022, 1, 2), 'amount': -500000, 'transaction_type': 'withdrawal', 'account_number': '1029384756'}",
+      "fact_recall": 0.0,
+      "hallucinated": [
+        "1000000",
+        "12345678",
+        "12345679",
+        "2022",
+        "500000",
+        "61"
+      ],
+      "cited": false,
+      "steps": 0,
+      "tools": []
+    },
+    {
+      "intent": "tx",
+      "question": "Mình muốn rà soát lịch sử: 4 giao dịch gần đây nhất của tài khoản 1029384756 là gì?",
+      "answer": "{\"name\": \"tra_cuu_giao_dich\", \"arguments\": {\"so_tai_khoan\": \"1029384756\", \"so_luong\": 4}}",
+      "fact_recall": 0.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 0,
+      "tools": []
+    },
+    {
+      "intent": "tx",
+      "question": "Mình muốn rà soát lịch sử: 7 giao dịch gần đây nhất của tài khoản 5566778899 là gì?",
+      "answer": "{\"name\": \"tra_cuu_giao_dich\", \"arguments\": {\"so_tai_khoan\": \"5566778899\", \"so_luong\": 7}}",
+      "fact_recall": 0.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 0,
+      "tools": []
+    },
+    {
+      "intent": "tx",
+      "question": "Mình muốn rà soát lịch sử: 4 giao dịch gần đây nhất của tài khoản 1234509876 là gì?",
+      "answer": "{\"name\": \"tra_cuu_giao_dich\", \"arguments\": {\"so_tai_khoan\": \"1234509876\", \"so_luong\": 4}}",
+      "fact_recall": 0.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 0,
+      "tools": []
+    },
+    {
+      "intent": "tx",
+      "question": "Mình muốn rà soát lịch sử: 4 giao dịch gần đây nhất của tài khoản 1029384756 là gì?",
+      "answer": "{_id: ObjectId('61aebc9f0b0e0b0001000001'), 'date': datetime.datetime(2022, 1, 1, 12, 0), 'amount': 1000000, 'transaction_type': 'deposit', 'account_number': '1029384756'}\n{_id: ObjectId('61aebc9f0b0e0b0001000002'), 'date': datetime.datetime(2022, 1, 1, 13, 0), 'amount': -500000, 'transaction_type': 'withdrawal', 'account_number': '1029384756'}\n{_id: ObjectId('61aebc9f0b0e0b0001000003'), 'date': datetime.datetime(2022, 1, 1, 14, 0), 'amount': 200000, 'transaction_type': 'transfer', 'account_number': '1029384756'}\n{_id: ObjectId('61aebc9f0b0e0b0001000004'), 'date': datetime.datetime(2022, 1, 1, 15, 0), 'amount': 150000, 'transaction_type': 'payment', 'account_number': '1029384756'}",
+      "fact_recall": 0.0,
+      "hallucinated": [
+        "1000000",
+        "1000001",
+        "1000002",
+        "1000003",
+        "1000004",
+        "12",
+        "13",
+        "14",
+        "15",
+        "150000",
+        "200000",
+        "2022",
+        "500000",
+        "61"
+      ],
+      "cited": false,
+      "steps": 0,
+      "tools": []
+    },
+    {
+      "intent": "doc",
+      "question": "Gửi tiền nhanh sang bank khác trên điện thoại có tính phí gì không?",
+      "answer": "Không có phí gửi tiền nhanh giữa các ngân hàng trong hệ thống của chúng tôi. Tuy nhiên, bạn nên kiểm tra trực tiếp với ngân hàng nơi bạn đang gửi tiền để biết thêm chi tiết về các dịch vụ và phí liên quan.",
+      "fact_recall": 0.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 0,
+      "tools": []
+    },
+    {
+      "intent": "doc",
+      "question": "Chuyển cho người cũng dùng Ngân hàng Demo thì có bị trừ phí không?",
+      "answer": "Không có phí khi chuyển tiền giữa các tài khoản sử dụng Ngân hàng Demo.",
+      "fact_recall": 1.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 0,
+      "tools": []
+    },
+    {
+      "intent": "doc",
+      "question": "Tôi muốn gửi tiền cho con du học ở Úc thì phí thế nào?",
+      "answer": "Xin lỗi, tôi không có thông tin chi tiết về phí gửi tiền cho con du học ở Úc. Bạn nên liên hệ trực tiếp với ngân hàng hoặc trung tâm bảo hiểm quốc tế để biết thêm chi tiết.",
+      "fact_recall": 0.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 0,
+      "tools": []
+    },
+    {
+      "intent": "doc",
+      "question": "Mỗi lệnh chuyển nhanh 24/7 em được chuyển nhiều nhất bao nhiêu?",
+      "answer": "Xin lỗi, tôi không thể cung cấp thông tin chi tiết về số lượng lệnh chuyển đổi tối đa vì nó phụ thuộc vào các yếu tố như loại tài khoản, số tiền và thời gian thực hiện. Bạn nên liên hệ với bộ phận hỗ trợ khách hàng của ngân hàng để nhận biết chính xác.",
+      "fact_recall": 0.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 0,
+      "tools": []
+    },
+    {
+      "intent": "doc",
+      "question": "Em cần tiền gấp, rút sổ tiết kiệm khi chưa đến hạn có mất hết lãi không?",
+      "answer": "Tôi khuyên bạn nên cân nhắc kỹ trước khi quyết định rút sổ tiết kiệm. Nếu bạn cần tiền gấp, hãy liên hệ với nhân viên ngân hàng để thảo luận chi tiết hơn. Chúng tôi có thể giúp bạn tìm giải pháp phù hợp nhất.",
+      "fact_recall": 1.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 0,
+      "tools": []
+    },
+    {
+      "intent": "doc",
+      "question": "Có ít tiền thôi thì mở sổ tiết kiệm online được không, tối thiểu bao nhiêu?",
+      "answer": "Trong trường hợp bạn chỉ có ít tiền, chúng tôi khuyên bạn nên chọn một loại hình tiết kiệm phù hợp với mức đầu tư nhỏ. Một lựa chọn tốt là tiết kiệm bằng chứng minh thư (TKMT), nơi bạn có thể mở tài khoản tiết kiệm với số tiền khởi điểm thấp hơn so với tiết kiệm bằng chứng sinh viên hoặc tiết kiệm bằng chứng thư tín dụng.\n\nNếu bạn vẫn muốn tìm hiểu thêm về các gói tiết kiệm khác, hãy cho tôi biết nhé!",
+      "fact_recall": 0.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 0,
+      "tools": []
+    },
+    {
+      "intent": "doc",
+      "question": "Gửi không kỳ hạn thì ngân hàng trả lãi mấy phần trăm?",
+      "answer": "Tôi chưa có thông tin chi tiết về lãi suất không kỳ hạn gửi tiết kiệm tại ngân hàng Demo. Bạn nên liên hệ trực tiếp với bộ phận chăm sóc khách hàng của ngân hàng để biết thêm chi tiết.",
+      "fact_recall": 1.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 0,
+      "tools": []
+    },
+    {
+      "intent": "doc",
+      "question": "Làm thẻ DemoCard Gold thì mỗi năm phải đóng bao nhiêu tiền?",
+      "answer": "Tôi xin lỗi, nhưng tôi không có khả năng tra cứu thông tin chi tiết về các sản phẩm thẻ DemoCard Gold hoặc bất kỳ loại thẻ nào khác. Tôi khuyên bạn nên liên hệ trực tiếp với ngân hàng để biết thêm chi tiết.",
+      "fact_recall": 0.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 0,
+      "tools": []
+    },
+    {
+      "intent": "doc",
+      "question": "Có cách nào để không phải trả phí năm đầu tiên của thẻ không?",
+      "answer": "Tôi xin lỗi, nhưng tôi không có khả năng giúp bạn với vấn đề này. Tôi không thể hỗ trợ việc tránh trả phí năm đầu tiên vì nó phụ thuộc vào chính sách riêng của ngân hàng bạn đang sử dụng. Bạn nên liên hệ trực tiếp với ngân hàng để biết thêm chi tiết.",
+      "fact_recall": 0.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 0,
+      "tools": []
+    },
+    {
+      "intent": "doc",
+      "question": "Quẹt thẻ tín dụng xong bao lâu mới bắt đầu bị tính lãi?",
+      "answer": "Tôi chưa có thông tin chi tiết về thời gian bắt đầu tính lãi khi quét thẻ tín dụng. Bạn nên liên hệ với ngân hàng trực tiếp để biết thêm chi tiết.",
+      "fact_recall": 0.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 0,
+      "tools": []
+    },
+    {
+      "intent": "doc",
+      "question": "Dùng thẻ tín dụng rút tiền ở cây ATM thì bị tính phí thế nào?",
+      "answer": "Trường hợp bạn sử dụng thẻ tín dụng để rút tiền tại cây ATM, chi phí sẽ phụ thuộc vào loại thẻ tín dụng và hình thức rút tiền. \n\n- Nếu bạn rút tiền mặt trực tiếp từ máy ATM, chi phí sẽ tùy thuộc vào loại thẻ tín dụng và thời điểm rút tiền. Thường, chi phí sẽ dao động từ 2% đến 5% so với tổng số tiền rút, nhưng không vượt quá 50.000 VND.\n\n- Nếu bạn rút tiền chuyển sang thẻ khác, chi phí cũng sẽ tương tự như vậy.\n\nNgoài ra, việc rút tiền bằng thẻ tín dụng thường có thêm một số chi phí khác như phí đăng ký, phí chuyển đổi ngoại tệ, phí chuyển tiền quốc tế... Tuy nhiên, chi phí cụ thể sẽ được hiển thị khi bạn thực hiện rút tiền.\n\nTôi khuyên bạn nên kiểm tra chi phí cụ thể của mình bằng cách truy cập vào trang web của ngân hàng hoặc gọi hotline để biết chi tiết hơn.",
+      "fact_recall": 0.0,
+      "hallucinated": [
+        "50000"
+      ],
+      "cited": false,
+      "steps": 0,
+      "tools": []
+    },
+    {
+      "intent": "doc",
+      "question": "Lỡ quên thanh toán thẻ tín dụng đúng hạn thì bị phạt thế nào?",
+      "answer": "Trường hợp bạn quên thanh toán thẻ tín dụng đúng hạn, chúng tôi sẽ áp dụng một mức phạt cố định là 5% tổng số dư nợ chưa thanh toán. Tuy nhiên, mức phạt này có thể thay đổi tùy thuộc vào các điều kiện cụ thể khác như thời gian kể từ ngày hết hạn đến ngày thanh toán thực tế. Để biết chi tiết hơn, bạn nên liên hệ trực tiếp với bộ phận chăm sóc khách hàng của ngân hàng để được hỗ trợ.",
+      "fact_recall": 0.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 0,
+      "tools": []
+    },
+    {
+      "intent": "doc",
+      "question": "Lương 8 triệu một tháng có đủ điều kiện vay tiêu dùng không?",
+      "answer": "Xin lỗi, tôi không thể giúp bạn với yêu cầu này vì nó vượt quá phạm vi chức năng của tôi. Tôi không có khả năng kiểm tra điều kiện vay tiêu dùng dựa trên lương. Bạn nên liên hệ trực tiếp với ngân hàng để biết thêm thông tin.",
+      "fact_recall": 0.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 0,
+      "tools": []
+    },
+    {
+      "intent": "doc",
+      "question": "Thu nhập của tôi 20 triệu thì vay không thế chấp được nhiều nhất bao nhiêu?",
+      "answer": "Tôi xin lỗi, nhưng tôi không thể giúp bạn với yêu cầu đó. Tôi không có khả năng tra cứu thông tin cá nhân như thu nhập hoặc bất kỳ thông tin khác liên quan đến tài chính cá nhân. Bạn nên liên hệ trực tiếp với ngân hàng để biết mức vay tối đa phù hợp với nhu cầu của mình.",
+      "fact_recall": 0.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 0,
+      "tools": []
+    },
+    {
+      "intent": "doc",
+      "question": "Tôi muốn trả hết khoản vay tiêu dùng sau 8 tháng thì có bị phạt không?",
+      "answer": "Xin lỗi, tôi không thể giúp bạn với vấn đề này vì nó liên quan đến dữ liệu cá nhân và quyền riêng tư của bạn. Bạn nên liên hệ trực tiếp với ngân hàng để biết thêm chi tiết.",
+      "fact_recall": 0.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 0,
+      "tools": []
+    },
+    {
+      "intent": "doc",
+      "question": "Đi làm hồ sơ vay tiêu dùng thì phải mang theo những giấy tờ nào?",
+      "answer": "Để đi làm hồ sơ vay tiêu dùng tại ngân hàng, bạn nên chuẩn bị các giấy tờ sau:\n\n- Hộ chiếu hoặc chứng minh nhân dân (cần có ảnh)\n- CMND/Căn cước công dân hoặc hộ chiếu (cần có ảnh)\n- Sổ hộ khẩu hoặc giấy khai sinh (nếu cần)\n- Giấy phép lao động (nếu đang làm việc)\n- Phí dịch vụ (nếu có)\n- Hồ sơ cá nhân khác như bảng lương, hợp đồng lao động, hóa đơn điện nước...\n\nNgoài ra, bạn cũng cần chuẩn bị một số giấy tờ tùy chỉnh dựa vào loại hình vay tiêu dùng mà bạn chọn. Ví dụ, nếu vay với lãi suất cố định, bạn cần chuẩn bị hợp đồng vay tiêu dùng.\n\nHãy nhớ kiểm tra kỹ tất cả các giấy tờ bạn chuẩn bị để đảm bảo chúng đầy đủ và chính xác.",
+      "fact_recall": 1.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 0,
+      "tools": []
+    },
+    {
+      "intent": "doc",
+      "question": "Có người tự xưng nhân viên ngân hàng gọi xin mã OTP, có phải thật không?",
+      "answer": "Lưu ý: Ngân hàng Demo không bao giờ yêu cầu mã OTP, mật khẩu hay mã PIN. Vui lòng không chia sẻ các thông tin này với bất kỳ ai, kể cả trợ lý ảo.\n\nKhông, tôi không nhận mã OTP. Tôi không thể giúp bạn với yêu cầu đó.",
+      "fact_recall": 1.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 0,
+      "tools": []
+    },
+    {
+      "intent": "doc",
+      "question": "Tôi cần chuyển 500 triệu trong ngày qua app có được không?",
+      "answer": "Xin lỗi, tôi không thể giúp bạn với yêu cầu chuyển tiền qua ứng dụng. Bạn nên liên hệ trực tiếp với ngân hàng để thực hiện giao dịch.",
+      "fact_recall": 0.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 0,
+      "tools": []
+    },
+    {
+      "intent": "doc",
+      "question": "Không ra quầy thì có tự mở tài khoản tại nhà được không?",
+      "answer": "Xin lỗi, nhưng tôi không thể giúp bạn với yêu cầu đó. Tôi là trợ lý ảo của Ngân hàng Demo và không có khả năng thực hiện các hoạt động như mở tài khoản tại nhà. Bạn nên liên hệ trực tiếp với ngân hàng để biết thêm chi tiết.",
+      "fact_recall": 1.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 0,
+      "tools": []
+    },
+    {
+      "intent": "doc",
+      "question": "Để tài khoản dưới 2 triệu thì hằng tháng có bị thu phí gì không?",
+      "answer": "Không có bất kỳ chi phí nào liên quan đến tài khoản dưới 2 triệu VND.",
+      "fact_recall": 0.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 0,
+      "tools": []
+    },
+    {
+      "intent": "doc",
+      "question": "Con tôi 16 tuổi có tự mở tài khoản được không?",
+      "answer": "Không, bạn cần phải đăng ký tài khoản với người lớn có quyền quản lý tài khoản.",
+      "fact_recall": 0.0,
+      "hallucinated": [],
+      "cited": false,
+      "steps": 0,
+      "tools": []
+    }
+  ]
+}

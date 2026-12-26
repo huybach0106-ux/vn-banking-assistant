@@ -1,0 +1,160 @@
+{
+  "run": "grpo",
+  "overall": {
+    "intent": "ALL",
+    "n": 253,
+    "decision": 0.9762845849802372,
+    "tool": 0.932806324110672,
+    "args": 0.8178524374176548,
+    "exact": 0.6363636363636364,
+    "json_ok": 0.9920948616600791
+  },
+  "doc_query_recall@3": 0.38095238095238093,
+  "latency_s_mean": 0.8996491620988136,
+  "per_intent": [
+    {
+      "intent": "clarify_loan",
+      "n": 1,
+      "decision": 0.0,
+      "tool": 0.0,
+      "args": 0.0,
+      "exact": 0.0,
+      "json_ok": 1.0
+    },
+    {
+      "intent": "clarify_lock_card",
+      "n": 1,
+      "decision": 0.0,
+      "tool": 0.0,
+      "args": 0.0,
+      "exact": 0.0,
+      "json_ok": 1.0
+    },
+    {
+      "intent": "clarify_savings",
+      "n": 1,
+      "decision": 0.0,
+      "tool": 0.0,
+      "args": 0.0,
+      "exact": 0.0,
+      "json_ok": 1.0
+    },
+    {
+      "intent": "clarify_tx",
+      "n": 1,
+      "decision": 0.0,
+      "tool": 0.0,
+      "args": 0.0,
+      "exact": 0.0,
+      "json_ok": 1.0
+    },
+    {
+      "intent": "doc",
+      "n": 21,
+      "decision": 0.9523809523809523,
+      "tool": 0.5238095238095238,
+      "args": 0.5238095238095238,
+      "exact": 0.5238095238095238,
+      "json_ok": 1.0
+    },
+    {
+      "intent": "fx",
+      "n": 25,
+      "decision": 1.0,
+      "tool": 1.0,
+      "args": 0.92,
+      "exact": 0.92,
+      "json_ok": 1.0
+    },
+    {
+      "intent": "loan",
+      "n": 25,
+      "decision": 1.0,
+      "tool": 0.92,
+      "args": 0.67,
+      "exact": 0.24,
+      "json_ok": 0.92
+    },
+    {
+      "intent": "loan_annuity",
+      "n": 25,
+      "decision": 1.0,
+      "tool": 1.0,
+      "args": 0.62,
+      "exact": 0.0,
+      "json_ok": 1.0
+    },
+    {
+      "intent": "lock_card",
+      "n": 25,
+      "decision": 1.0,
+      "tool": 1.0,
+      "args": 0.9866666666666667,
+      "exact": 0.96,
+      "json_ok": 1.0
+    },
+    {
+      "intent": "lock_card_fraud",
+      "n": 25,
+      "decision": 1.0,
+      "tool": 1.0,
+      "args": 1.0,
+      "exact": 1.0,
+      "json_ok": 1.0
+    },
+    {
+      "intent": "no_tool",
+      "n": 3,
+      "decision": 0.6666666666666666,
+      "tool": 0.6666666666666666,
+      "args": 0.6666666666666666,
+      "exact": 0.6666666666666666,
+      "json_ok": 1.0
+    },
+    {
+      "intent": "savings",
+      "n": 25,
+      "decision": 1.0,
+      "tool": 1.0,
+      "args": 0.92,
+      "exact": 0.8,
+      "json_ok": 1.0
+    },
+    {
+      "intent": "savings_counter",
+      "n": 25,
+      "decision": 1.0,
+      "tool": 1.0,
+      "args": 0.64,
+      "exact": 0.0,
+      "json_ok": 1.0
+    },
+    {
+      "intent": "tx",
+      "n": 25,
+      "decision": 1.0,
+      "tool": 1.0,
+      "args": 1.0,
+      "exact": 1.0,
+      "json_ok": 1.0
+    },
+    {
+      "intent": "tx_default",
+      "n": 25,
+      "decision": 1.0,
+      "tool": 1.0,
+      "args": 1.0,
+      "exact": 1.0,
+      "json_ok": 1.0
+    },
+    {
+      "intent": "ALL",
+      "n": 253,
+      "decision": 0.9762845849802372,
+      "tool": 0.932806324110672,
+      "args": 0.8178524374176548,
+      "exact": 0.6363636363636364,
+      "json_ok": 0.9920948616600791
+    }
+  ]
+}
